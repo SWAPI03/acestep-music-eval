@@ -52,17 +52,19 @@ Automatic metrics, plus one listening check by the author (a Hindi speaker) on p
    At 30 s native the same comparison was 7.46 vs 7.54 enjoyment.
 3. **Letting the planner rewrite the caption hurts.** In Run A it drifted off-brief (a jazz trio became a gentle romantic piano piece). Turning that off raised average enjoyment from 7.32 to 7.47.
 4. **Shift (1 vs 3) and planner size (1.7B vs 4B) make no measurable difference.** Each came out better in exactly 20 of 40 matched pairs.
-5. **English lyrics come through more clearly in ACE-Step**, by Whisper word match:
+5. **Lyrics: about level in English, ACE-Step clearly ahead in Hindi.** Second check on the finalists with Whisper large-v3 (and the Hindi-tuned IndicWhisper for 09), counting lyric lines sung correctly in the 30 s:
 
-   | Prompt | ACE-Step (mean of takes) | Magic Hour |
+   | Prompt | Magic Hour | ACE-Step (our two finalists) |
    |---|---|---|
-   | 06 folk | 0.98 | 0.87 |
-   | 07 synthpop | 0.97 | 0.92 |
-   | 08 hip hop | 0.95 | 0.86 |
-   | 10 rock | 0.95 | 0.74 |
+   | 06 folk | 3 | 4, 4 |
+   | 07 synthpop | 8 | 7, 7 |
+   | 08 hip hop | 7 | 8, 8 |
+   | 09 Hindi ballad | 1 | 3, 3 (up to 5 across all takes) |
+   | 10 rock | 6 | 4, 7 |
 
-6. **Hindi (09) goes to Magic Hour by ear.** Whisper rated our Hindi lyrics far clearer, but by ear Magic Hour's take beats every ACE-Step take. So Whisper's Hindi score on sung vocals is not used as evidence. One likely cause on our side: the planner guessed the vocal language as "unknown" on every Hindi take, and by default its guess replaces the prompt's language. `--no-cot-language` fixes that; those takes are still to be judged by ear.
-7. **Best-of-N picker:** on its score (enjoyment + 0.5 × production quality + 2 × CLAP), the best take is ahead on 9 of 10 prompts and narrowly behind on 09.
+   A Hindi speaker confirmed the 09 counts by ear: Magic Hour sings the first line and repeats it. The earlier check with the small Whisper model exaggerated our English lead, so it is not used.
+6. **Hindi (09) is split.** By ear, Magic Hour's take sounds better than the ACE-Step takes checked so far, but it ignores most of the lyrics. One likely cause on our side: the planner guessed the vocal language as "unknown" on every Hindi take, and by default its guess replaces the prompt's language. `--no-cot-language` fixes that (run c2); those takes are still to be judged by ear for sound.
+7. **Final automatic score** (`final_scores.csv`, `scripts/final_score.py`): an equal-weight average of sound (Audiobox enjoyment, production quality, usefulness), prompt match (CLAP, relative to the best finalist), lyric lines sung (vocal prompts) and clean audio (no early ending or silent gaps). Our best finalist scores higher than Magic Hour on all 10 prompts. On sound alone the margins are small (0.05 to 0.43 out of 10), and the weights are our own choice, so this is a screening result, not the verdict. The verdict is the blind human test.
 
 ## Fairness and limits
 
