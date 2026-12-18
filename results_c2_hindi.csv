@@ -1,0 +1,9 @@
+file,duration_s,lufs,peak_dbfs,clipped,music_ends_s,dead_tail_s,gaps_inside_s,pct_below_250,pct_250_2k,pct_above_2k,lr_corr,bpm_req,bpm_detected,bpm_err_pct,key_req,key_top,key_match,id,aes_CE,aes_CU,aes_PC,aes_PQ
+ace_09_hindi_ballad_s11.wav,30.0,-13.7,-1.0,0,28,2.0,0,56.4,39.4,4.16,0.81,76,76.0,0.0,E major,E major,True,09,7.48,7.78,6.47,8.44
+ace_09_hindi_ballad_s123.wav,30.0,-14.6,-1.8,0,28,2.0,0,32.6,64.9,2.52,0.7,76,71.8,5.6,E major,E major,True,09,7.52,7.78,5.59,8.4
+ace_09_hindi_ballad_s2026.wav,30.0,-13.5,-1.0,0,28,2.0,0,48.9,49.1,2.01,0.68,76,51.7,32.0,E major,E major,True,09,7.61,7.82,6.25,8.42
+ace_09_hindi_ballad_s22.wav,30.0,-15.8,-3.2,0,28,2.0,0,35.0,59.7,5.27,0.61,76,71.8,5.6,E major,E major,True,09,7.64,7.81,6.13,8.39
+ace_09_hindi_ballad_s33.wav,30.0,-15.9,-1.5,0,28,2.0,1,34.8,58.1,7.1,0.52,76,76.0,0.0,E major,G# minor,False,09,7.23,7.62,5.91,8.26
+ace_09_hindi_ballad_s42.wav,30.0,-16.1,-2.2,0,28,2.0,0,48.1,44.5,7.41,0.46,76,76.0,0.0,E major,E major,True,09,7.76,7.96,5.54,8.48
+ace_09_hindi_ballad_s44.wav,30.0,-14.3,-1.4,0,28,2.0,0,42.8,55.5,1.74,0.62,76,51.7,32.0,E major,E major,True,09,7.65,7.85,6.1,8.4
+ace_09_hindi_ballad_s7.wav,30.0,-18.3,-1.0,0,28,2.0,0,39.4,55.5,5.03,0.79,76,80.7,6.2,E major,E major,True,09,7.65,7.63,6.08,8.14

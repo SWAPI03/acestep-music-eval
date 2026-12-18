@@ -1,0 +1,124 @@
+{
+ "run": "c2_hindi",
+ "dit": "acestep-v15-xl-sft",
+ "lm": "acestep-5Hz-lm-1.7B",
+ "settings": {
+  "steps": 50,
+  "cfg": 7.0,
+  "shift": 1.0,
+  "thinking": true,
+  "cot_caption": false,
+  "duration": 40.0,
+  "cot_language": false
+ },
+ "seeds": [
+  42,
+  7,
+  123,
+  2026,
+  11,
+  22,
+  33,
+  44
+ ],
+ "ace_commit": "2e59c9d",
+ "clips": [
+  {
+   "id": "09",
+   "seed": 42,
+   "secs": 42.0,
+   "lm_metadata": {
+    "bpm": 76,
+    "duration": 40,
+    "keyscale": "E major",
+    "timesignature": "4"
+   },
+   "file": "ace_09_hindi_ballad_s42.wav"
+  },
+  {
+   "id": "09",
+   "seed": 7,
+   "secs": 42.0,
+   "lm_metadata": {
+    "bpm": 76,
+    "duration": 40,
+    "keyscale": "E major",
+    "timesignature": "4"
+   },
+   "file": "ace_09_hindi_ballad_s7.wav"
+  },
+  {
+   "id": "09",
+   "seed": 123,
+   "secs": 42.0,
+   "lm_metadata": {
+    "bpm": 76,
+    "duration": 40,
+    "keyscale": "E major",
+    "timesignature": "4"
+   },
+   "file": "ace_09_hindi_ballad_s123.wav"
+  },
+  {
+   "id": "09",
+   "seed": 2026,
+   "secs": 42.0,
+   "lm_metadata": {
+    "bpm": 76,
+    "duration": 40,
+    "keyscale": "E major",
+    "timesignature": "4"
+   },
+   "file": "ace_09_hindi_ballad_s2026.wav"
+  },
+  {
+   "id": "09",
+   "seed": 11,
+   "secs": 42.0,
+   "lm_metadata": {
+    "bpm": 76,
+    "duration": 40,
+    "keyscale": "E major",
+    "timesignature": "4"
+   },
+   "file": "ace_09_hindi_ballad_s11.wav"
+  },
+  {
+   "id": "09",
+   "seed": 22,
+   "secs": 42.0,
+   "lm_metadata": {
+    "bpm": 76,
+    "duration": 40,
+    "keyscale": "E major",
+    "timesignature": "4"
+   },
+   "file": "ace_09_hindi_ballad_s22.wav"
+  },
+  {
+   "id": "09",
+   "seed": 33,
+   "secs": 42.0,
+   "lm_metadata": {
+    "bpm": 76,
+    "duration": 40,
+    "keyscale": "E major",
+    "timesignature": "4"
+   },
+   "file": "ace_09_hindi_ballad_s33.wav"
+  },
+  {
+   "id": "09",
+   "seed": 44,
+   "secs": 42.0,
+   "lm_metadata": {
+    "bpm": 76,
+    "duration": 40,
+    "keyscale": "E major",
+    "timesignature": "4"
+   },
+   "file": "ace_09_hindi_ballad_s44.wav"
+  }
+ ],
+ "total_secs": 143.3
+}

@@ -11,6 +11,9 @@ Reject rules (any one rejects):
   vocal prompts: lyric 'heard' < MH heard - 0.15   (sung words are clearly less intelligible)
   repaints: loudness jumps more than 6 dB across the seam (the music audibly restarts)
 
+For takes cut from 40 s with a 3 s fade (FADED runs), the fade itself reads as up to ~3 s of
+"tail", so the early-ending rule there is dead_tail_s >= 5 (music really stops before the fade).
+
 Rank: aes_CE (enjoyment) + 0.5 * aes_PQ (production quality) + 2 * clap (prompt match).
 
 Usage: python3 -I pick_best.py <music-eval dir> <K> <out.csv>
@@ -25,8 +28,10 @@ RUNS = {  # run folder -> metrics csv  (Run A left out: the LM rewrote captions 
     "b3_shift3": "results_b3_shift3.csv",
     "b4_lm4b": "results_b4_lm4b.csv",
     "repaint": "results_repaint.csv",  # best tail-only rejects with the ending regenerated
-    "c1_cut30": "results_c1_cut30.csv",  # 40 s generations cut to 30 s with a 1.5 s fade
+    "c1_cut30": "results_c1_cut30.csv",  # 40 s generations cut to 30 s with a 3 s fade
+    "c2_hindi": "results_c2_hindi.csv",  # 09 only, vocal language forced to Hindi
 }
+FADED = {"c1_cut30", "c2_hindi"}
 
 
 def main():
@@ -60,7 +65,7 @@ def main():
     for _, r in pool.iterrows():
         m = mh.loc[r.id]
         w = []
-        if r.dead_tail_s >= 3: w.append(f"dead tail {r.dead_tail_s:.0f}s")
+        if r.dead_tail_s >= (5 if r.run in FADED else 3): w.append(f"dead tail {r.dead_tail_s:.0f}s")
         if r.gaps_inside_s > 0: w.append("gap inside")
         if r.clipped > 0: w.append("clipping")
         if r.clap < m.clap - 0.05: w.append("off-prompt")

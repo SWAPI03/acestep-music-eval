@@ -11,6 +11,7 @@ Options (all optional):
     --steps 50 --cfg 7.0 --shift 1.0 --thinking/--no-thinking
     --no-cot-caption   keep the planner but stop it rewriting the caption
     --duration 40      generate longer (cut to 30 s later with scripts/crop_fade.py)
+    --no-cot-language  use the prompt's vocal language instead of the planner's guess
 Outputs: runs/<run>/ace_<id>_<name>_s<seed>.wav and runs/<run>/log.json
 """
 import json
@@ -107,6 +108,9 @@ class Ace:
             shift=s["shift"],
             thinking=s["thinking"],
             use_cot_caption=s.get("cot_caption", True),
+            # by default the planner's own language guess replaces vocal_language; it guessed
+            # 'unknown' on every Hindi take, so --no-cot-language forces the prompt's language
+            use_cot_language=s.get("cot_language", True),
         )
         config = GenerationConfig(batch_size=len(seeds), seeds=list(seeds),
                                   use_random_seed=False, audio_format="wav")
@@ -219,7 +223,7 @@ def repaint_main(jobs: str = "repaint_jobs.json", run: str = "repaint", seeds: s
 def main(run: str = "run_a", ids: str = "all", seeds: str = "42",
          dit: str = "acestep-v15-xl-sft", lm: str = "acestep-5Hz-lm-1.7B",
          steps: int = 50, cfg: float = 7.0, shift: float = 1.0, thinking: bool = True,
-         cot_caption: bool = True, duration: float = 30.0):
+         cot_caption: bool = True, duration: float = 30.0, cot_language: bool = True):
     here = pathlib.Path(__file__).parent
     prompts = json.loads((here / "prompts.json").read_text(encoding="utf-8"))
     if ids != "all":
@@ -227,7 +231,7 @@ def main(run: str = "run_a", ids: str = "all", seeds: str = "42",
         prompts = [p for p in prompts if p["id"] in wanted]
     seed_list = [int(x) for x in seeds.split(",")]
     settings = {"steps": steps, "cfg": cfg, "shift": shift, "thinking": thinking,
-                "cot_caption": cot_caption, "duration": duration}
+                "cot_caption": cot_caption, "duration": duration, "cot_language": cot_language}
     out = here / "runs" / run
     out.mkdir(parents=True, exist_ok=True)
 
