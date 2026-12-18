@@ -1,0 +1,158 @@
+{
+ "run": "run_a",
+ "dit": "acestep-v15-xl-sft",
+ "lm": "acestep-5Hz-lm-1.7B",
+ "settings": {
+  "steps": 50,
+  "cfg": 7.0,
+  "shift": 1.0,
+  "thinking": true
+ },
+ "seeds": [
+  42
+ ],
+ "ace_commit": "2e59c9d",
+ "clips": [
+  {
+   "id": "01",
+   "seed": 42,
+   "secs": 9.7,
+   "lm_metadata": {
+    "bpm": 80,
+    "caption": "A classic lo-fi hip-hop instrumental built around a warm, looping Rhodes piano sample that imparts a nostalgic and slightly melancholic feel. A steady, relaxed boom-bap drum beat with a soft kick and a snappy snare provides the rhythmic foundation, complemented by a smooth, melodic bassline that follows the chord progression. The entire track is bathed in a gentle vinyl crackle and tape hiss, creating a cozy, analog texture. The arrangement is minimalist and repetitive, designed for focused listening or relaxation, with a consistent, laid-back groove throughout.",
+    "duration": 30,
+    "keyscale": "D minor",
+    "language": "unknown",
+    "timesignature": "4"
+   },
+   "file": "ace_01_lofi_s42.wav"
+  },
+  {
+   "id": "02",
+   "seed": 42,
+   "secs": 7.2,
+   "lm_metadata": {
+    "bpm": 90,
+    "caption": "An epic cinematic orchestral piece that builds from an atmospheric opening into a powerful climax. It begins with delicate piano arpeggios over lush string pads, creating a sense of anticipation. The arrangement gradually swells, introducing soaring cello melodies before erupting at its peak with thunderous percussion hits, driving staccato strings, and heroic brass fanfares. A brief dynamic shift introduces a more modern texture with subtle electronic pulses beneath the orchestra for tension. The track culminates in a massive crescendo featuring layered choir-like synths and crashing drums, ending abruptly after reaching a grand scale, followed by a quiet outro returning to the initial gentle piano theme which fades to silence.",
+    "duration": 30,
+    "keyscale": "C minor",
+    "language": "unknown",
+    "timesignature": "4"
+   },
+   "file": "ace_02_trailer_s42.wav"
+  },
+  {
+   "id": "03",
+   "seed": 42,
+   "secs": 7.0,
+   "lm_metadata": {
+    "bpm": 128,
+    "caption": "An upbeat, instrumental electronic track with a tropical house feel. It opens with a bright, plucky synth melody reminiscent of a kalimba, layered over a crisp electronic drum beat and a subtle synth bass. A synthesized flute-like lead carries the main theme, which evolves with the introduction of warm synth pads and chordal stabs, building into an energetic, four-on-the-floor chorus. The arrangement features dynamic builds and drops, including a brief breakdown with a tape-stop effect before launching back into the full, layered groove. The track concludes by gracefully fading out on its core melodic and rhythmic elements.",
+    "duration": 30,
+    "keyscale": "F major",
+    "language": "unknown",
+    "timesignature": "4"
+   },
+   "file": "ace_03_future_bass_vlog_s42.wav"
+  },
+  {
+   "id": "04",
+   "seed": 42,
+   "secs": 7.2,
+   "lm_metadata": {
+    "bpm": 110,
+    "caption": "'An upbeat instrumental track driven by a clean, plucky synth arpeggio that establishes the main melodic hook from the start. A steady four-on-the-floor drum machine beat with crisp hi-hats provides a consistent groove, complemented by a simple sub-bass line anchoring the harmony. The arrangement builds through layering various digital textures: short, staccato synth motifs punctuate the rhythm while atmospheric pads swell to introduce harmonic depth during the chorus sections. The structure is cyclical and hypnotic, characteristic of tech-focused electronic music, leading into an ambient breakdown where all rhythmic elements fall away for sustained chords before returning for a final section and fading out on ambient pads.'",
+    "duration": 30,
+    "keyscale": "G major",
+    "language": "unknown",
+    "timesignature": "4"
+   },
+   "file": "ace_04_tech_ad_s42.wav"
+  },
+  {
+   "id": "05",
+   "seed": 42,
+   "secs": 7.0,
+   "lm_metadata": {
+    "bpm": 120,
+    "caption": "A gentle and romantic instrumental piece led by an expressive grand piano playing flowing arpeggios and heartfelt melodies with a clean tone and spacious reverb. A subtle acoustic bass provides a warm foundation while light shakers establish a soft groove that gradually builds into a steady, relaxed Bossa Nova-style rhythm. The arrangement is smooth and elegant, creating a peaceful yet nostalgic atmosphere perfect for quiet contemplation or a lounge setting. The song progresses through melodic variations before gracefully fading out on sustained chords.",
+    "duration": 30,
+    "keyscale": "Bb major",
+    "language": "unknown",
+    "timesignature": "4"
+   },
+   "file": "ace_05_jazz_cafe_s42.wav"
+  },
+  {
+   "id": "06",
+   "seed": 42,
+   "secs": 6.7,
+   "lm_metadata": {
+    "bpm": 96,
+    "caption": "A gentle and heartfelt folk song driven by a clean, fingerpicked acoustic guitar playing arpeggiated chords. A warm, clear male vocal delivers a nostalgic and sincere melody. The arrangement builds subtly in the chorus with the addition of a strummed acoustic guitar and layered vocal harmonies, creating a fuller, more hopeful sound. The overall mood is peaceful, reflective, and evocative of homecoming, characteristic of modern Americana or singer-songwriter styles.",
+    "duration": 30,
+    "keyscale": "D major",
+    "language": "en",
+    "timesignature": "4"
+   },
+   "file": "ace_06_folk_s42.wav"
+  },
+  {
+   "id": "07",
+   "seed": 42,
+   "secs": 7.1,
+   "lm_metadata": {
+    "bpm": 118,
+    "caption": "An energetic synth-pop track driven by a powerful four-on-the-floor drum machine beat with classic gated reverb on the snare. The song opens with shimmering arpeggiated synths before introducing a strong female lead vocal processed with spacious reverb and delay tails that echo key phrases. The arrangement builds into an anthemic chorus featuring massive supersaw chord stabs and layered vocals. Following each chorus is an instrumental drop dominated by a catchy, melodic saw-wave synth lead, characteristic of Eurodance or trance music. A brief bridge offers a moment of dynamic contrast before launching back into the high-energy final choruses and drops.",
+    "duration": 30,
+    "keyscale": "A minor",
+    "language": "en",
+    "timesignature": "4"
+   },
+   "file": "ace_07_synthpop_s42.wav"
+  },
+  {
+   "id": "08",
+   "seed": 42,
+   "secs": 6.8,
+   "lm_metadata": {
+    "bpm": 90,
+    "caption": "A motivational hip-hop track built on an inspirational piano loop and a steady boom-bap drum machine beat. A male rapper delivers verses with a clear, determined flow, leading into an anthemic chorus featuring powerful layered vocal harmonies that emphasize the song's message of perseverance. The arrangement includes soulful female vocal ad-libs during an instrumental break, adding texture over subtle synth pads before building back to a final, impactful chorus fades out.",
+    "duration": 30,
+    "keyscale": "E minor",
+    "language": "en",
+    "timesignature": "4"
+   },
+   "file": "ace_08_hiphop_s42.wav"
+  },
+  {
+   "id": "09",
+   "seed": 42,
+   "secs": 6.0,
+   "lm_metadata": {
+    "bpm": 76,
+    "caption": "romantic ballad style.",
+    "duration": 30,
+    "keyscale": "E major",
+    "language": "unknown",
+    "timesignature": "4"
+   },
+   "file": "ace_09_hindi_ballad_s42.wav"
+  },
+  {
+   "id": "10",
+   "seed": 42,
+   "secs": 6.8,
+   "lm_metadata": {
+    "bpm": 140,
+    "caption": "An anthemic modern rock track driven by a wall of heavily distorted, chugging guitars and a powerful, punchy drum kit. A soaring male lead vocal, layered with massive gang-vocal harmonies, delivers an uplifting and defiant melody. The production is immense and polished, with a wide stereo image and significant reverb creating a stadium-sized soundscape. The track maintains a high-energy, driving pace throughout, culminating in a powerful, sustained vocal note before an abrupt end.",
+    "duration": 30,
+    "keyscale": "E major",
+    "language": "en",
+    "timesignature": "4"
+   },
+   "file": "ace_10_rock_anthem_s42.wav"
+  }
+ ],
+ "total_secs": 269.8
+}

@@ -1,0 +1,11 @@
+file,duration_s,lufs,peak_dbfs,clipped,music_ends_s,dead_tail_s,gaps_inside_s,pct_below_250,pct_250_2k,pct_above_2k,lr_corr,bpm_req,bpm_detected,bpm_err_pct,key_req,key_top,key_match,id,aes_CE,aes_CU,aes_PC,aes_PQ
+ace_01_lofi_s42.wav,30.0,-17.0,-1.0,0,24,6.0,0,76.4,20.6,3.0,0.84,80,80.7,0.9,D minor,D minor,True,01,7.05,7.69,5.18,7.87
+ace_02_trailer_s42.wav,30.0,-13.5,-1.0,0,23,7.0,0,63.5,34.0,2.52,0.27,90,89.1,1.0,C minor,C minor,True,02,7.22,8.18,5.31,8.11
+ace_03_future_bass_vlog_s42.wav,30.0,-13.4,-1.0,0,29,1.0,0,45.4,49.0,5.56,0.49,128,129.2,0.9,F major,C# major,False,03,7.56,8.19,6.24,8.14
+ace_04_tech_ad_s42.wav,30.0,-15.0,-1.0,0,23,7.0,0,77.3,17.9,4.7,0.48,110,107.7,2.1,G major,G major,True,04,7.57,8.2,5.26,8.31
+ace_05_jazz_cafe_s42.wav,30.0,-14.7,-1.0,0,25,5.0,0,78.8,20.8,0.44,0.55,120,117.5,2.1,Bb major,C# minor,False,05,7.37,8.13,5.32,7.79
+ace_06_folk_s42.wav,30.0,-16.8,-1.0,0,29,1.0,1,55.4,38.3,6.32,0.88,96,64.6,32.7,D major,D major,True,06,7.83,8.19,5.53,8.6
+ace_07_synthpop_s42.wav,30.0,-13.2,-1.0,0,30,0.0,0,36.4,54.2,9.33,0.73,118,117.5,0.5,A minor,A minor,True,07,7.64,7.76,6.99,8.26
+ace_08_hiphop_s42.wav,30.0,-13.1,-1.0,0,26,4.0,0,47.0,44.7,8.3,0.82,90,89.1,1.0,E minor,E major,False,08,7.4,7.78,6.58,8.38
+ace_09_hindi_ballad_s42.wav,30.0,-14.1,-1.0,0,30,0.0,0,44.2,51.7,4.11,0.54,76,76.0,0.0,E major,E major,True,09,7.68,7.87,5.73,8.31
+ace_10_rock_anthem_s42.wav,30.0,-13.8,-1.0,0,30,0.0,0,41.7,44.5,13.83,0.87,140,152.0,8.6,E major,E major,True,10,7.35,7.86,6.87,8.16
