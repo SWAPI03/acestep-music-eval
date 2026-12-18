@@ -1,7 +1,8 @@
 """ACE-Step 1.5 on Modal: generate the 10 benchmark prompts and save WAVs locally.
 
 Run from the music-eval folder (PowerShell):
-    modal run acestep_modal.py --run run_a
+    python -m modal run acestep_modal.py::main --run run_a
+    python -m modal run acestep_modal.py::repaint_main      (fix early endings, see repaint_main)
 Options (all optional):
     --ids 01,06        only these prompt ids (default: all)
     --seeds 42,7       one clip per seed per prompt (default: 42)
@@ -123,6 +124,94 @@ class Ace:
                 clips.append({"id": p["id"], "seed": int(a["params"]["seed"]),
                               "wav": fh.read(), "secs": secs, "lm_metadata": meta})
         return clips
+
+    @modal.method()
+    def repaint(self, p: dict, src_wav: bytes, start: float, seeds: list, s: dict) -> list:
+        """Latent inpainting: keep the source up to `start`, regenerate start..end from noise.
+
+        Used to fix clips whose music stops early (a silent 'dead tail'). The DiT sees the
+        kept audio as context, so the new ending continues the same groove/key/sound.
+        """
+        import tempfile
+
+        from acestep.inference import GenerationConfig, GenerationParams, generate_music
+
+        tmp = tempfile.mkdtemp()
+        src = os.path.join(tmp, "src.wav")
+        with open(src, "wb") as fh:
+            fh.write(src_wav)
+        instrumental = bool(p["instrumental"])
+        params = GenerationParams(
+            task_type="repaint",
+            src_audio=src,
+            repainting_start=float(start),
+            repainting_end=-1,
+            chunk_mask_mode="explicit",
+            repaint_mode=s.get("repaint_mode", "aggressive"),
+            caption=p["caption"],
+            lyrics="[Instrumental]" if instrumental else p["lyrics"],
+            instrumental=instrumental,
+            bpm=p["bpm"],
+            keyscale=p["key"],
+            inference_steps=s["steps"],
+            guidance_scale=s["cfg"],
+            shift=s["shift"],
+        )
+        config = GenerationConfig(batch_size=len(seeds), seeds=list(seeds),
+                                  use_random_seed=False, audio_format="wav")
+        t0 = time.time()
+        res = generate_music(self.dit_h, self.lm_h, params, config, save_dir=tmp)
+        secs = round(time.time() - t0, 1)
+        if not res.success:
+            return [{"id": p["id"], "error": str(res.error), "secs": secs}]
+        clips = []
+        for a in res.audios:
+            with open(a["path"], "rb") as fh:
+                clips.append({"id": p["id"], "seed": int(a["params"]["seed"]),
+                              "wav": fh.read(), "secs": secs})
+        return clips
+
+
+@app.local_entrypoint()
+def repaint_main(jobs: str = "repaint_jobs.json", run: str = "repaint", seeds: str = "11,22,33",
+                 dit: str = "acestep-v15-xl-sft", steps: int = 50, cfg: float = 7.0,
+                 shift: float = 1.0, mode: str = "aggressive"):
+    """Fix early endings: modal run acestep_modal.py::repaint_main
+    repaint_jobs.json = [{"src": "runs/b4_lm4b/ace_01_lofi_s123.wav", "id": "01", "start": 22.0}, ...]
+    Output: runs/<run>/rp_<id>_<src run><src seed>_from<start>_s<seed>.wav  e.g. rp_01_b4s123_from22_s11.wav
+    """
+    here = pathlib.Path(__file__).parent
+    prompts = {p["id"]: p for p in json.loads((here / "prompts.json").read_text(encoding="utf-8"))}
+    job_list = json.loads((here / jobs).read_text(encoding="utf-8"))
+    seed_list = [int(x) for x in seeds.split(",")]
+    settings = {"steps": steps, "cfg": cfg, "shift": shift, "repaint_mode": mode}
+    out = here / "runs" / run
+    out.mkdir(parents=True, exist_ok=True)
+
+    ace = Ace(dit=dit)
+    log = {"run": run, "dit": dit, "settings": settings, "seeds": seed_list,
+           "ace_commit": ACE_COMMIT, "clips": []}
+    args = [(prompts[j["id"]], (here / j["src"]).read_bytes(), j["start"], seed_list, settings)
+            for j in job_list]
+    t0 = time.time()
+    for j, clips in zip(job_list, ace.repaint.starmap(args)):
+        src = pathlib.Path(j["src"])
+        tag = src.parent.name.replace("run_", "").split("_")[0]  # run_b1->b1, b4_lm4b->b4
+        src_seed = src.stem.rsplit("_s", 1)[1]
+        for c in clips:
+            c["src"], c["start"] = j["src"], j["start"]
+            if "error" in c:
+                print(f"[{c['id']}] ERROR: {c['error']}")
+                log["clips"].append(c)
+                continue
+            fn = f"rp_{c['id']}_{tag}s{src_seed}_from{int(j['start'])}_s{c['seed']}.wav"
+            (out / fn).write_bytes(c.pop("wav"))
+            c["file"] = fn
+            log["clips"].append(c)
+            print(f"[{c['id']}] saved {fn} ({c['secs']}s)")
+    log["total_secs"] = round(time.time() - t0, 1)
+    (out / "log.json").write_text(json.dumps(log, indent=1, ensure_ascii=False), encoding="utf-8")
+    print(f"done: {len(log['clips'])} clips in {log['total_secs']}s -> {out}")
 
 
 @app.local_entrypoint()
