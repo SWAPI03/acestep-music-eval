@@ -9,12 +9,13 @@ Reject rules (any one rejects):
   clipped > 0             digital clipping
   clap < MH clap - 0.05   matches its prompt clearly worse than Magic Hour does
   vocal prompts: lyric 'heard' < MH heard - 0.15   (sung words are clearly less intelligible)
+  repaints: loudness jumps more than 6 dB across the seam (the music audibly restarts)
 
 Rank: aes_CE (enjoyment) + 0.5 * aes_PQ (production quality) + 2 * clap (prompt match).
 
 Usage: python3 -I pick_best.py <music-eval dir> <K> <out.csv>
 """
-import os, sys
+import glob, os, sys
 
 import pandas as pd
 
@@ -23,14 +24,18 @@ RUNS = {  # run folder -> metrics csv  (Run A left out: the LM rewrote captions 
     "b2_shift1": "results_b2_shift1.csv",
     "b3_shift3": "results_b3_shift3.csv",
     "b4_lm4b": "results_b4_lm4b.csv",
+    "repaint": "results_repaint.csv",  # best tail-only rejects with the ending regenerated
+    "c1_cut30": "results_c1_cut30.csv",  # 40 s generations cut to 30 s with a 1.5 s fade
 }
 
 
 def main():
     root, k, out = sys.argv[1], int(sys.argv[2]), sys.argv[3]
     rd = lambda f, **kw: pd.read_csv(os.path.join(root, f), dtype={"id": str}, **kw)
-    clap = rd("results_clap.csv")
-    lyr = rd("results_lyrics.csv") if os.path.exists(os.path.join(root, "results_lyrics.csv")) else None
+    cat = lambda pat: pd.concat([pd.read_csv(f, dtype={"id": str}) for f in sorted(glob.glob(os.path.join(root, pat)))],
+                                ignore_index=True)
+    clap = cat("results_clap*.csv")
+    lyr = cat("results_lyrics*.csv") if glob.glob(os.path.join(root, "results_lyrics*.csv")) else None
 
     mh = rd("results_mh_baseline.csv").merge(clap[clap.run == "baseline_mh"][["file", "clap"]], on="file")
     if lyr is not None:
@@ -46,7 +51,10 @@ def main():
             d = d.merge(lyr[lyr.run == run][["file", "heard", "transcript"]], on="file", how="left")
         pool.append(d)
     pool = pd.concat(pool, ignore_index=True)
-    pool["seed"] = pool.file.str.extract(r"_s(\d+)\.wav")[0]
+    seam_f = os.path.join(root, "results_repaint_seam.csv")
+    if os.path.exists(seam_f):
+        pool = pool.merge(pd.read_csv(seam_f), on="file", how="left")
+    pool["seed"] = pool.file.str.extract(r"_s(\d+)\.wav")[0]  # for repaints: the repaint seed
 
     why = []
     for _, r in pool.iterrows():
@@ -56,6 +64,7 @@ def main():
         if r.gaps_inside_s > 0: w.append("gap inside")
         if r.clipped > 0: w.append("clipping")
         if r.clap < m.clap - 0.05: w.append("off-prompt")
+        if pd.notna(r.get("seam_jump_db")) and abs(r.seam_jump_db) > 6: w.append("seam jump")
         if "heard" in r and pd.notna(r.get("heard")) and pd.notna(m.get("heard")) and r.heard < m.heard - 0.15:
             w.append("lyrics unclear")
         why.append("; ".join(w))

@@ -10,6 +10,7 @@ Options (all optional):
     --lm  acestep-5Hz-lm-1.7B | acestep-5Hz-lm-4B
     --steps 50 --cfg 7.0 --shift 1.0 --thinking/--no-thinking
     --no-cot-caption   keep the planner but stop it rewriting the caption
+    --duration 40      generate longer (cut to 30 s later with scripts/crop_fade.py)
 Outputs: runs/<run>/ace_<id>_<name>_s<seed>.wav and runs/<run>/log.json
 """
 import json
@@ -100,7 +101,7 @@ class Ace:
             vocal_language=p.get("language", "unknown") if not instrumental else "unknown",
             bpm=p["bpm"],
             keyscale=p["key"],
-            duration=30.0,
+            duration=float(s.get("duration", 30.0)),
             inference_steps=s["steps"],
             guidance_scale=s["cfg"],
             shift=s["shift"],
@@ -218,7 +219,7 @@ def repaint_main(jobs: str = "repaint_jobs.json", run: str = "repaint", seeds: s
 def main(run: str = "run_a", ids: str = "all", seeds: str = "42",
          dit: str = "acestep-v15-xl-sft", lm: str = "acestep-5Hz-lm-1.7B",
          steps: int = 50, cfg: float = 7.0, shift: float = 1.0, thinking: bool = True,
-         cot_caption: bool = True):
+         cot_caption: bool = True, duration: float = 30.0):
     here = pathlib.Path(__file__).parent
     prompts = json.loads((here / "prompts.json").read_text(encoding="utf-8"))
     if ids != "all":
@@ -226,7 +227,7 @@ def main(run: str = "run_a", ids: str = "all", seeds: str = "42",
         prompts = [p for p in prompts if p["id"] in wanted]
     seed_list = [int(x) for x in seeds.split(",")]
     settings = {"steps": steps, "cfg": cfg, "shift": shift, "thinking": thinking,
-                "cot_caption": cot_caption}
+                "cot_caption": cot_caption, "duration": duration}
     out = here / "runs" / run
     out.mkdir(parents=True, exist_ok=True)
 
