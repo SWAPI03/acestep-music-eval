@@ -1,0 +1,10 @@
+# audio stays out of git (130+ clips, ~6 MB each); final paired samples ship as MP3s
+*.wav
+*.flac
+plots*/
+__pycache__/
+*.pyc
+.env
+.venv/
+venv*/
+.modal.toml
