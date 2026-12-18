@@ -1,0 +1,13 @@
+# measurement and picking (runs on CPU)
+numpy
+pandas
+soundfile
+librosa
+pyloudnorm
+matplotlib
+torch
+audiobox_aesthetics
+transformers
+faster-whisper
+# generation on Modal
+modal
