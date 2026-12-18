@@ -7,7 +7,11 @@ Equal-weight average of the sub-scores that apply:
             Whisper large-v3, IndicWhisper for Hindi)
   Clean   = 10 x (1 - unwanted silence / 30 s); unwanted = early ending of 3+ s on uncut
             takes, plus silent gaps inside
+  SongEval = 2 x mean of SongEval coherence, musicality, memorability, clarity (each 1-5);
+            vocal naturalness left out so instrumentals and songs are scored the same way.
+            Optional: used when results_songeval/finalists.json exists.
 """
+import json, os
 import re, sys
 import pandas as pd
 
@@ -43,7 +47,16 @@ df["Lyrics"] = 10 * df.lines / df.groupby("id").lines.transform("max")
 sil = df.gaps + df["tail"].where((df["tail"] >= 3) & ~df.faded, 0)
 df["silence_s"] = sil
 df["Clean"] = 10 * (1 - sil / 30)
-df["Final"] = df[["Sound", "Match", "Lyrics", "Clean"]].mean(axis=1, skipna=True)
+parts = ["Sound", "Match", "Lyrics", "Clean"]
+se_path = f"{root}/results_songeval/finalists.json"
+if os.path.exists(se_path):
+    se = json.load(open(se_path))
+    key = df.name.str.replace(".wav", "", regex=False)
+    for dim in ["Coherence", "Musicality", "Memorability", "Clarity", "Naturalness"]:
+        df["se_" + dim] = key.map(lambda k: se.get(k, {}).get(dim))
+    df["SongEval"] = 2 * df[["se_Coherence", "se_Musicality", "se_Memorability", "se_Clarity"]].mean(axis=1)
+    parts.insert(1, "SongEval")
+df["Final"] = df[parts].mean(axis=1, skipna=True)
 df.round(2).to_csv(f"{root}/final_scores.csv", index=False)
 pd.set_option("display.width", 200)
-print(df[["name", "Sound", "Match", "Lyrics", "Clean", "Final", "lines", "silence_s"]].round(2).to_string(index=False))
+print(df[["name"] + parts + ["Final", "lines", "silence_s"]].round(2).to_string(index=False))

@@ -31,11 +31,12 @@ How ACE-Step makes a clip: a text encoder (Qwen3-Embedding-0.6B) reads the capti
 | Prompt match | CLAP (`laion/clap-htsat-unfused`) cosine between clip and caption | does it sound like what was asked |
 | Lyric intelligibility | faster-whisper `small`, in-order word match to the lyric sheet | can you hear the real words |
 | Endings and gaps | RMS envelope | music that stops 3+ s early, or holes in the middle |
+| Coherence, musicality, memorability, structure | SongEval (ASLP lab, CC BY-NC-SA), finalists only | a second quality judge, trained on musicians' ratings of songs |
 | Loudness, clipping, spectrum, stereo, tempo, key | pyloudnorm, librosa | basic engineering checks |
 
 ## Findings so far
 
-Automatic metrics, plus one listening check by the author (a Hindi speaker) on prompt 09.
+Automatic metrics from four judges (Audiobox Aesthetics, SongEval, CLAP, Whisper/IndicWhisper), plus one listening check by the author (a Hindi speaker) on prompt 09.
 
 1. **Early endings were the main defect, and they come from the plan, not the diffusion.** ACE-Step plans a whole song into the length it is given, so at 30 s, 48 of 130 takes went silent 3+ s early (Magic Hour: 4 of 10).
    - **Repaint did not fix it.** Regenerating the last ~6 s with latent inpainting kept the rest intact (0.97 to 0.997 correlation), but only 7 of 45 repaints then played to the end. The model wrote a new outro, because the region was still the end of a 30 s piece.
@@ -64,7 +65,10 @@ Automatic metrics, plus one listening check by the author (a Hindi speaker) on p
 
    A Hindi speaker confirmed the 09 counts by ear: Magic Hour sings the first line and repeats it. The earlier check with the small Whisper model exaggerated our English lead, so it is not used.
 6. **Hindi (09) is split.** By ear, Magic Hour's take sounds better than the ACE-Step takes checked so far, but it ignores most of the lyrics. One likely cause on our side: the planner guessed the vocal language as "unknown" on every Hindi take, and by default its guess replaces the prompt's language. `--no-cot-language` fixes that (run c2); those takes are still to be judged by ear for sound.
-7. **Final automatic score** (`final_scores.csv`, `scripts/final_score.py`): an equal-weight average of sound (Audiobox enjoyment, production quality, usefulness), prompt match (CLAP, relative to the best finalist), lyric lines sung (vocal prompts) and clean audio (no early ending or silent gaps). Our best finalist scores higher than Magic Hour on all 10 prompts. On sound alone the margins are small (0.05 to 0.43 out of 10), and the weights are our own choice, so this is a screening result, not the verdict. The verdict is the blind human test.
+7. **A second quality judge disagrees with the first.** SongEval (ASLP lab; trained on ratings from 16 professional musicians, scoring coherence, musicality, memorability and structure clarity) prefers Magic Hour's take on 8 of 10 prompts, including all 5 vocal ones (mean 7.06 vs 6.60 out of 10 for our finalists). Ours win only 02 trailer and 03 future bass. Audiobox, the first judge, favoured ours on sound. SongEval was trained on full-length English and Chinese songs, so 30 s clips, instrumentals and Hindi are outside its training data; it is still the judge closest to how musicians rate songs, and it agrees with the author's ear on 09.
+8. **Final automatic score** (`final_scores.csv`, `scripts/final_score.py`): an equal-weight average of sound (Audiobox), song quality (SongEval), prompt match (CLAP, relative to the best finalist), lyric lines sung (vocal prompts) and clean audio (no early ending or silent gaps). Our best finalist still scores higher on all 10 prompts, but only because it follows the brief better: prompt match, lyrics, and music that runs the full 30 s. On the music itself the two quality judges split. The weights are our own choice, so this is a screening result; the blind human test decides.
+
+**Where this points:** ACE-Step with automatic checks is better at doing what was asked (the right words, the right style, no dead air). Magic Hour's takes are rated more musical by the musician-trained judge. The blind test should show which of those listeners care about more.
 
 ## Fairness and limits
 
