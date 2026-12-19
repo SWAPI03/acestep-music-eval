@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Blind music listening test</title>
+<meta name="claude:search" content="A blind A/B listening test for short AI-generated music clips. Each step plays two unlabeled 30-second clips made from the same written brief, and the listener picks the one they prefer; for songs they also pick which sings the given lyrics better. At the end the page shows a short result code to copy and send back. Also called a blind taste test, pairwise preference test or ABX-style survey.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif&family=Instrument+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#f4f1ea,#0f2624);--card:light-dark(#ffffff,#163533);--ink:light-dark(#10211f,#eef4f1);--soft:light-dark(#4b5d5a,#a9bdb8);--line:light-dark(#d9d3c7,#2a4b48);--deep:#0f3b38;--acc:#ff6f59;--acc2:light-dark(#0f3b38,#9fe3d3)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font:17px/1.55 "Instrument Sans",system-ui,sans-serif;overflow-x:clip}
+h1,h2{font-family:"Instrument Serif",Georgia,serif;font-weight:400;line-height:1.05;margin:0}
+button{font:inherit;cursor:pointer}
+button:focus-visible,input:focus-visible,textarea:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+.wrap{max-width:860px;margin:0 auto;padding:0 max(16px,4vw)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+header{background:var(--deep);color:#eef4f1;padding:36px 0 30px}
+header h1{font-size:clamp(34px,6vw,52px)}
+header p{margin:10px 0 0;color:#cfe3de;max-width:62ch}
+#bar{height:6px;background:#1f5a55;border-radius:3px;margin-top:22px;overflow:hidden}
+#bar i{display:block;height:100%;width:0;background:var(--acc);transition:width .3s}
+#step{margin-top:8px;font-size:14px;color:#cfe3de}
+</style>
+<header><div class="wrap">
+  <h1>Which clip sounds better?</h1>
+  <p>Ten pairs of 30-second music clips. Both clips in a pair were made from the same brief. Listen to both, then pick the one you prefer. Headphones help. It takes about 10 minutes.</p>
+  <div id="bar"><i></i></div>
+  <div id="step">Not started</div>
+</div></header>
+
+<style>
+main{padding:28px 0 60px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:clamp(18px,3vw,28px)}
+label{display:block;font-weight:600;margin-bottom:6px}
+input[type=text],textarea{width:100%;font:16px/1.4 inherit;padding:12px 14px;border:1px solid var(--line);border-radius:10px;background:var(--bg);color:var(--ink)}
+textarea{min-height:96px;resize:vertical}
+.go{background:var(--acc);color:#fff;border:0;border-radius:999px;padding:14px 26px;font-weight:700;min-height:48px}
+.go:disabled{opacity:.45;cursor:not-allowed}
+.ghost{background:none;border:1px solid var(--line);color:var(--ink);border-radius:999px;padding:12px 20px;min-height:44px}
+.row{display:flex;gap:12px;flex-wrap:wrap;align-items:center;margin-top:18px}
+.brief{color:var(--soft);margin:6px 0 0}
+.brief b{color:var(--ink);font-weight:600}
+details{margin-top:12px}
+summary{cursor:pointer;font-weight:600;color:var(--acc2)}
+pre.lyr{white-space:pre-wrap;font:16px/1.6 "Instrument Sans",system-ui,sans-serif;background:var(--bg);border-radius:10px;padding:12px 14px;margin:10px 0 0}
+.players{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:14px;margin-top:20px}
+.pl{border:1px solid var(--line);border-radius:14px;padding:16px;background:var(--bg)}
+.pl h3{margin:0 0 10px;font-size:18px}
+.pl button.play{width:100%;min-height:56px;border-radius:12px;border:0;background:var(--deep);color:#fff;font-weight:700;display:flex;align-items:center;justify-content:center;gap:10px}
+.pl .wave{display:flex;align-items:end;gap:3px;height:34px;margin-top:12px}
+.pl .wave span{flex:1;background:var(--line);border-radius:2px}
+.pl .wave span.on{background:var(--acc)}
+.pl small{display:block;margin-top:8px;color:var(--soft);font-size:14px}
+fieldset{border:0;padding:0;margin:22px 0 0}
+legend{font-weight:700;margin-bottom:10px;padding:0}
+.opts{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,150px),1fr));gap:10px}
+.opt{border:2px solid var(--line);border-radius:12px;padding:12px;min-height:48px;text-align:center;background:var(--card);color:var(--ink);font-weight:600}
+.opt[aria-pressed=true]{border-color:var(--acc);background:color-mix(in srgb,var(--acc) 14%,var(--card))}
+.note{font-size:14px;color:var(--soft);margin-top:10px}
+#code{font:16px/1.4 ui-monospace,Menlo,monospace;word-break:break-all;background:var(--bg);border:1px dashed var(--line);border-radius:10px;padding:14px;margin-top:12px}
+</style>
+<main><div class="wrap">
+
+  <section id="intro" class="card">
+    <h2 style="font-size:30px">Before you start</h2>
+    <p class="brief">You won't be told which system made which clip, and the order is shuffled for every listener. There are no right answers: go with what you would rather listen to. If two clips feel the same, say so.</p>
+    <div style="margin-top:16px">
+      <label for="who">Your first name or initials</label>
+      <input id="who" type="text" autocomplete="off" placeholder="So your answers aren't counted twice">
+    </div>
+    <div class="row"><button id="start" class="go">Start listening</button></div>
+  </section>
+
+  <section id="test" class="card" hidden>
+    <h2 id="ptitle" style="font-size:28px"></h2>
+    <p class="brief"><b>The brief:</b> <span id="pbrief"></span></p>
+    <details id="plyr" hidden><summary>Show the lyrics</summary><pre class="lyr" id="plyrtext"></pre></details>
+    <div class="players" id="players"></div>
+    <p class="note" id="hint">Play both clips (at least 10 seconds each) to unlock your answer.</p>
+    <fieldset id="q1"><legend>Which clip do you prefer overall?</legend><div class="opts" data-q="pref"></div></fieldset>
+    <fieldset id="q2" hidden><legend>Which clip sings the lyrics above more clearly and correctly?</legend><div class="opts" data-q="lyr"></div></fieldset>
+    <div class="row">
+      <button id="back" class="ghost">Back</button>
+      <button id="next" class="go" disabled>Next pair</button>
+    </div>
+  </section>
+
+  <section id="done" class="card" hidden>
+    <h2 style="font-size:30px">Thank you, that's all ten</h2>
+    <div style="margin-top:16px">
+      <label for="cmt">Anything you noticed? (optional)</label>
+      <textarea id="cmt" placeholder="For example: one of the two often sounded more natural, or the singing was hard to follow"></textarea>
+    </div>
+    <p class="brief" style="margin-top:16px">Copy this code and send it back to the person who shared the test. It holds your answers; nothing is saved on this page.</p>
+    <div id="code"></div>
+    <div class="row"><button id="copy" class="go">Copy code</button><span id="copied" class="note" aria-live="polite"></span></div>
+  </section>
+
+</div></main>
+
+<script>
+{
+const $ = id => document.getElementById(id);
+let pairs = [], st = null, auds = [];
+
+function rng(seed){ let s = seed >>> 0; return () => { s = (s + 0x6D2B79F5) >>> 0; let t = s; t = Math.imul(t ^ t >>> 15, t | 1); t ^= t + Math.imul(t ^ t >>> 7, t | 61); return ((t ^ t >>> 14) >>> 0) / 4294967296; }; }
+function shuffle(a, r){ a = a.slice(); for (let i = a.length - 1; i > 0; i--){ const j = Math.floor(r() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; }
+function save(){ try { localStorage.setItem("blindtest", JSON.stringify(st)); } catch (e) {} }
+function load(){ try { return JSON.parse(localStorage.getItem("blindtest") || "null"); } catch (e) { return null; } }
+
+function newState(){
+  const seed = crypto.getRandomValues(new Uint32Array(1))[0];
+  const r = rng(seed);
+  const order = shuffle(pairs.map(p => p.id), r);
+  const sides = {}; order.forEach(id => { const p = pairs.find(x => x.id === id); sides[id] = shuffle(p.files, r); });
+  return { seed, order, sides, i: 0, ans: {}, heard: {}, who: "", cmt: "", started: false };
+}
+
+function stop(){ auds.forEach(a => { try { a.pause(); } catch (e) {} }); }
+
+function opts(el, q, id){
+  const labels = [["1", "Clip 1"], ["2", "Clip 2"], ["same", "No preference"]];
+  if (q === "lyr") labels[2][1] = "About the same";
+  el.innerHTML = labels.map(([v, t]) => `<button type="button" class="opt" data-v="${v}" aria-pressed="false">${t}</button>`).join("");
+  const cur = (st.ans[id] || {})[q];
+  el.querySelectorAll(".opt").forEach(b => {
+    if (cur && toLabel(cur, id) === b.dataset.v) b.setAttribute("aria-pressed", "true");
+    b.onclick = () => {
+      if (el.dataset.locked === "1") return;
+      st.ans[id] = st.ans[id] || {};
+      st.ans[id][q] = b.dataset.v === "same" ? "same" : st.sides[id][+b.dataset.v - 1].replace(".mp3", "");
+      el.querySelectorAll(".opt").forEach(x => x.setAttribute("aria-pressed", String(x === b)));
+      save(); gate();
+    };
+  });
+}
+function toLabel(v, id){ if (v === "same") return "same"; const k = st.sides[id].findIndex(f => f.replace(".mp3", "") === v); return String(k + 1); }
+
+function bars(n){ let h = ""; const r = rng(n * 7919); for (let i = 0; i < 28; i++) h += `<span style="height:${20 + Math.round(r() * 80)}%"></span>`; return h; }
+
+function render(){
+  const id = st.order[st.i], p = pairs.find(x => x.id === id);
+  $("ptitle").textContent = `Pair ${st.i + 1} of ${st.order.length}`;
+  $("pbrief").textContent = p.brief;
+  $("plyr").hidden = p.instrumental; $("q2").hidden = p.instrumental;
+  if (!p.instrumental){ $("plyrtext").textContent = p.lyrics.replace(/^\[.*\]\s*$/gm, "").replace(/\n{3,}/g, "\n\n").trim(); $("plyr").open = false; }
+  stop();
+  $("players").innerHTML = st.sides[id].map((f, k) => `
+    <div class="pl"><h3>Clip ${k + 1}</h3>
+      <button type="button" class="play" id="pb${k}" aria-label="Play clip ${k + 1}">▶ Play</button>
+      <div class="wave" id="wv${k}">${bars(k + 1 + st.i * 3)}</div>
+      <small id="tm${k}">0:00 / 0:30</small>
+    </div>`).join("");
+  auds = st.sides[id].map((f, k) => {
+    const a = new Audio("audio/" + f); a.preload = "auto";
+    const btn = $("pb" + k), spans = $("wv" + k).children, tm = $("tm" + k);
+    btn.onclick = () => {
+      if (a.paused){ auds.forEach((o, j) => { if (j !== k) { o.pause(); $("pb" + j).textContent = "▶ Play"; } }); a.play().catch(() => { tm.textContent = "Tap again to play"; }); btn.textContent = "❚❚ Pause"; }
+      else { a.pause(); btn.textContent = "▶ Play"; }
+    };
+    a.ontimeupdate = () => {
+      const f2 = a.duration ? a.currentTime / a.duration : 0, on = Math.round(f2 * spans.length);
+      for (let j = 0; j < spans.length; j++) spans[j].className = j < on ? "on" : "";
+      const s = Math.floor(a.currentTime); tm.textContent = `0:${String(s).padStart(2, "0")} / 0:30`;
+      st.heard[id] = st.heard[id] || [0, 0];
+      if (a.currentTime > st.heard[id][k]) { st.heard[id][k] = Math.min(30, a.currentTime); if (Math.floor(a.currentTime) % 2 === 0) save(); }
+      gate();
+    };
+    a.onended = () => { btn.textContent = "▶ Play again"; save(); };
+    return a;
+  });
+  document.querySelectorAll(".opts").forEach(el => opts(el, el.dataset.q, id));
+  $("back").disabled = st.i === 0;
+  $("next").textContent = st.i === st.order.length - 1 ? "Finish" : "Next pair";
+  progress(); gate();
+}
+
+function gate(){
+  const id = st.order[st.i], p = pairs.find(x => x.id === id), h = st.heard[id] || [0, 0];
+  const ok = h[0] >= 10 && h[1] >= 10;
+  document.querySelectorAll(".opts").forEach(el => { el.dataset.locked = ok ? "0" : "1"; el.style.opacity = ok ? "1" : ".5"; });
+  $("hint").hidden = ok;
+  const a = st.ans[id] || {};
+  $("next").disabled = !(ok && a.pref && (p.instrumental || a.lyr));
+}
+
+function progress(){
+  const n = st.order.length, d = st.order.filter(id => { const a = st.ans[id] || {}, p = pairs.find(x => x.id === id); return a.pref && (p.instrumental || a.lyr); }).length;
+  document.querySelector("#bar i").style.width = (100 * d / n) + "%";
+  $("step").textContent = st.started ? (d === n ? "All ten answered" : `${d} of ${n} answered`) : "Not started";
+}
+
+function finish(){
+  stop(); st.done = true; save();
+  $("test").hidden = true; $("done").hidden = false; $("cmt").value = st.cmt || ""; code(); progress();
+}
+function code(){
+  const out = { v: 1, n: st.who || "", s: st.seed, a: st.order.map(id => [id, (st.ans[id] || {}).pref || "", (st.ans[id] || {}).lyr || ""]), c: st.cmt || "" };
+  const b = btoa(unescape(encodeURIComponent(JSON.stringify(out)))).replace(/\+/g, "-").replace(/\//g, "_").replace(/=+$/, "");
+  $("code").textContent = "MUSICTEST-" + b;
+}
+
+function show(){
+  $("who").value = st.who || "";
+  if (st.done) return finish();
+  if (st.started){ $("intro").hidden = true; $("test").hidden = false; render(); }
+  else progress();
+}
+
+$("who").addEventListener("input", e => { st.who = e.target.value.trim().slice(0, 40); save(); });
+$("cmt").addEventListener("input", e => { st.cmt = e.target.value.slice(0, 600); save(); code(); });
+$("start").onclick = () => { st.started = true; save(); $("intro").hidden = true; $("test").hidden = false; render(); };
+$("next").onclick = () => { if (st.i < st.order.length - 1){ st.i++; save(); render(); window.scrollTo({ top: 0, behavior: "smooth" }); } else finish(); };
+$("back").onclick = () => { if (st.i > 0){ st.i--; save(); render(); } };
+$("copy").onclick = async () => { try { await navigator.clipboard.writeText($("code").textContent); $("copied").textContent = "Copied. Now paste it in your message."; } catch (e) { $("copied").textContent = "Couldn't copy automatically: select the code above and copy it."; } };
+
+fetch("pairs.json").then(r => r.json()).then(p => {
+  pairs = p;
+  const saved = load();
+  st = saved && saved.order && saved.order.length === pairs.length && saved.order.every(id => pairs.some(x => x.id === id)) ? saved : newState();
+  window.claude?.hot?.snapshot?.(() => st);
+  show();
+}).catch(() => { $("step").textContent = "Couldn't load the clips. Reload the page to try again."; });
+}
+</script>
+</body>
+</html>
