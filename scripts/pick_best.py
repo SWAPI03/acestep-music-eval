@@ -30,8 +30,15 @@ RUNS = {  # run folder -> metrics csv  (Run A left out: the LM rewrote captions 
     "repaint": "results_repaint.csv",  # best tail-only rejects with the ending regenerated
     "c1_cut30": "results_c1_cut30.csv",  # 40 s generations cut to 30 s with a 3 s fade
     "c2_hindi": "results_c2_hindi.csv",  # 09 only, vocal language forced to Hindi
+    "d1_cut30": "results_d1_cut30.csv",  # 8 more seeds for the 8 prompts that were not clear wins
+    "d2_cut30": "results_d2_cut30.csv",  # same 8 prompts at guidance (CFG) 5 instead of 7
+    "e1_cut30": "results_e1_cut30.csv",  # ACE-formatted prompts (section tags, BPM/key only as settings), XL SFT
+    "e2_cut30": "results_e2_cut30.csv",  # same prompts, XL turbo (8 steps)
+    "f1_cut30": "results_f1_cut30.csv",  # original prompts, XL turbo (8 steps)
+    "g1_cut30": "results_g1_cut30.csv",  # 16 more seeds of the f1 setup
+    "i1_cut30": "results_i1_cut30.csv",  # f1 setup with DCW 0.02/0.06 (ACE-Step's Think-mode values)
 }
-FADED = {"c1_cut30", "c2_hindi"}
+FADED = {"c1_cut30", "c2_hindi", "d1_cut30", "d2_cut30", "e1_cut30", "e2_cut30", "f1_cut30", "g1_cut30", "i1_cut30"}
 
 
 def main():
