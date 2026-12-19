@@ -1,0 +1,81 @@
+run,file,id,hyp_words,matched,heard,coverage_first,transcript
+e1_cut30,ace_06_folk_s1.wav,06,32,31,0.969,0.775,"Music  Dust on the window, light on the floor  Your old coat still hangs by the door  Kettle is singing the songs that we knew  Every small morning still sounds like you"
+e1_cut30,ace_06_folk_s2.wav,06,37,35,0.946,0.761,"Just on the window, light on the floor Your old coat still hangs by the door  Kettle is singing the songs that we knew Every small morning still sounds like you  So I'll keep the porch alive"
+e1_cut30,ace_06_folk_s3.wav,06,37,36,0.973,0.783,"[""Light On Floor""]  Dust on the window, light on the floor  Your old coat still hangs by the door  Catalyst singing the songs that we knew  Every small morning still sounds like you  So I'll keep the porch light on"
+e1_cut30,ace_06_folk_s4.wav,06,30,29,0.967,0.784,"🎵  Dust on the window, light on the floor  Your old coat still hangs by the door  Catalyst singing the songs that we knew  Every small morning still sounds like you"
+e1_cut30,ace_06_folk_s5.wav,06,31,31,1.0,0.816,"[""Light On The Floor""]  Dust on the window, light on the floor  Your old coat still hangs by the door  Kettle is singing the songs that we knew  Every small morning still sounds like you"
+e1_cut30,ace_06_folk_s6.wav,06,30,30,1.0,0.811,"[""Light On The Floor""]  Dust on the window, light on the floor  Your old coat still hangs by the door  Kettle is singing the songs that we knew  Every small morning still sounds like"
+e1_cut30,ace_06_folk_s8.wav,06,38,38,1.0,0.809,"[""Dust on the Window""]  Dust on the window, light on the floor  Your old coat still hangs by the door  Kettle is singing the songs that we knew  Every small morning still sounds like you  So I'll keep the porch light on"
+e1_cut30,ace_06_folk_s9.wav,06,31,30,0.968,0.789,"Music  Dust on the window, light on the floor  Your old coat still hangs by the door  Kettle is singing the songs that we knew  Every small morning still sounds like"
+e1_cut30,ace_07_synthpop_s1.wav,07,38,33,0.868,0.702,"Oh, oh, oh  City lights are callin' out my name  Every street is glowing like a flame  I don't need a reason or a plan  Tonight, I'm runnin' faster than I can  We are neon We are gold"
+e1_cut30,ace_07_synthpop_s2.wav,07,0,0,0.0,0.0,"[""Every Street Is Glowing Like A Flame""]"
+e1_cut30,ace_07_synthpop_s3.wav,07,19,19,1.0,0.043,"We are Neon, we are Gold, hearts too loud to be controlled, turn it up and let it shine."
+e1_cut30,ace_07_synthpop_s4.wav,07,13,9,0.692,0.125,"We are Neon, we are Gold, but we're still out to be controlled."
+e1_cut30,ace_07_synthpop_s5.wav,07,0,0,0.0,0.0,
+e1_cut30,ace_07_synthpop_s6.wav,07,36,35,0.972,0.778,"The city lights are calling out my name Every street is glowing like a flame  I don't need a reason or a plan Tonight I'm running faster than I can  We are neon, we are gold"
+e1_cut30,ace_07_synthpop_s8.wav,07,12,12,1.0,0.067,"We are Neon, we are Gold Hearts too loud to be controlled"
+e1_cut30,ace_07_synthpop_s9.wav,07,32,32,1.0,0.8,🎵🎵🎵  City lights are calling out my name  Every street is glowing like a flame  I don't need a reason or a plan  Tonight I'm running faster than I can  We are Neon
+e1_cut30,ace_08_hiphop_s1.wav,08,0,0,0.0,0.0,
+e1_cut30,ace_08_hiphop_s2.wav,08,0,0,0.0,0.0,
+e1_cut30,ace_08_hiphop_s3.wav,08,48,47,0.979,0.887,"Yeah, woke up early with a plan in my head Turned every no into fuel instead  Late nights working while the city sleeps Building something solid, building something  deep Step by step, I'm on my way  Every grind gets me closer each day Keep it moving, never slow"
+e1_cut30,ace_08_hiphop_s4.wav,08,46,44,0.957,0.83,yeah  woke up early with a plant in my head turned every no into fuel instead late  nights working while the city sleeps building something solid building  something deep step-by-step I'm on my way every grind gets me closer each day  Keep it moving
+e1_cut30,ace_08_hiphop_s5.wav,08,42,38,0.905,0.731,"Yeah, yeah, woke up early with a plant in my head Turned every note into fuel instead  Late nights working while the city sleeps Building something solid, building something  deep  Step by step I'm on my way Every grind gets me closer"
+e1_cut30,ace_08_hiphop_s6.wav,08,0,0,0.0,0.0,
+e1_cut30,ace_08_hiphop_s8.wav,08,48,47,0.979,0.887,"Uh, woke up early with a plan in my head, turned every no into fuel instead, late nights working  while the city sleeps, building something solid, building something deep, step by step, I'm  on my way, every grind gets me closer each day, keep it moving, never slow."
+e1_cut30,ace_08_hiphop_s9.wav,08,24,24,1.0,0.233,ли  something solid building something deep step by step  I'm on my way every grind gets me closer each day  keep it moving never slow
+e1_cut30,ace_09_hindi_ballad_s1.wav,09,15,9,0.6,0.5,"शुबकी तुप है, तेरी आखो में सारा रूप है..  छलते चलते जो तुब मिल गया।"
+e1_cut30,ace_09_hindi_ballad_s2.wav,09,19,14,0.737,0.609,"तेरी हासी में सुबह की दूप है, तेरी आखो में सारा रूप है, चलते चलते जो तु मिल गया।"
+e1_cut30,ace_09_hindi_ballad_s3.wav,09,17,14,0.824,0.667,"तेरी हसी में सुबह की धूप है, तेरी आखो में सारा रूप है.  चलते चलते जो तु..."
+e1_cut30,ace_09_hindi_ballad_s4.wav,09,19,11,0.579,0.478,"तेरी हासी में सुबहा की दूप हैं, तेरी आखो में सारा रूप हैं, चलते चलते जो तो मिल गया।"
+e1_cut30,ace_09_hindi_ballad_s5.wav,09,19,15,0.789,0.652,तेरी हासी में सुबह की दूप है  तेरी आखो में सारा रूप है  चलते चलते जो तु मिल गया
+e1_cut30,ace_09_hindi_ballad_s6.wav,09,19,14,0.737,0.609,"तेरी हासी में सुबह की दूप है, तेरी आखो में सारा रूप है, चलते चलते जो तु मिल गया।"
+e1_cut30,ace_09_hindi_ballad_s8.wav,09,27,18,0.667,0.545,"तेरी हाँसी में सुबह की दूप हैं, तेरी आखो में सारा रूप हैं, चलते चलते जो तु मिल गया, दिल का हर एक को ना खिल गया।"
+e1_cut30,ace_09_hindi_ballad_s9.wav,09,19,15,0.789,0.652,"तेरी हसी में सुबह की धूप है, तेरी आखो में सारा रूब है, चलते-चलते जो तु मिल गया."
+e1_cut30,ace_10_rock_anthem_s1.wav,10,0,0,0.0,0.0,
+e1_cut30,ace_10_rock_anthem_s2.wav,10,13,11,0.846,0.125,"We won't fall, we won't fade, standing tall through the flames, raising light."
+e1_cut30,ace_10_rock_anthem_s3.wav,10,21,21,1.0,0.115,"We won't fall, we won't fade, standing tall through the flames, raise it loud, let it ring, this is the night."
+e1_cut30,ace_10_rock_anthem_s4.wav,10,45,43,0.956,0.843,"HANDS UP HIGH WE'RE BREAKING THROUGH THE NOISE  THUNDER ROLLING EVERY HEART OF VOICE  NO MORE WAITING ON THE OTHER SIDE  TONIGHT THE FIRE'S BURNING IN OUR EYES  WE WON'T FALL, WE WON'T FIGHT  STANDING TALL THROUGH THE FLAMES  Raise it loud  Let it ring"
+e1_cut30,ace_10_rock_anthem_s5.wav,10,11,11,1.0,0.154,"We won't fall, we won't fade, standing tall through the flames"
+e1_cut30,ace_10_rock_anthem_s6.wav,10,11,11,1.0,0.154,"We won't fall, we won't fade, standing tall through the flames"
+e1_cut30,ace_10_rock_anthem_s8.wav,10,14,14,1.0,0.118,"We won't fall, we won't fade Standing tall through the flames, raise it loud"
+e1_cut30,ace_10_rock_anthem_s9.wav,10,14,14,1.0,0.118,"We won't fall! We won't fade! Standing tall through the flames, raise it loud!"
+e2_cut30,ace_06_folk_s1.wav,06,32,30,0.938,0.75,"Music  Dust on the window, light on the floor  Your old coat still hangs by the door  Kettle that singing the songs that we knew  Every small morning still sounds like you"
+e2_cut30,ace_06_folk_s2.wav,06,30,29,0.967,0.784,"music  dust on the window.  light on the floor.  your old coat still hangs by the door.  kettle is singing, songs that we knew.  every small morning still sounds like ..."
+e2_cut30,ace_06_folk_s3.wav,06,31,29,0.935,0.763,"Music  Dust on the window, light on the floor  Your coat still hangs by the door  Cattle is singing the songs that we knew  Every small morning still sounds like you"
+e2_cut30,ace_06_folk_s4.wav,06,30,25,0.833,0.676,"Just on the window, light on the floor Your old coat still hangs by the door  Get a listen in the songs that we knew  Every small morning still sounds"
+e2_cut30,ace_06_folk_s5.wav,06,30,29,0.967,0.784,"[""Light On The Floor""]  Dust on the window, light on the floor  Your old coat still hangs by the door  Kettle is singing the songs that we know  Every small morning still sounds like"
+e2_cut30,ace_06_folk_s6.wav,06,31,29,0.935,0.763,"Music  Dust on the window, light on the floor  Your old coat still hangs by the door  Catalyst singing the songs that we knew  Every small morning still sounds like you"
+e2_cut30,ace_06_folk_s8.wav,06,0,0,0.0,0.0,"[""Light On The Floor""]"
+e2_cut30,ace_06_folk_s9.wav,06,30,26,0.867,0.703,"Music  Dust on the window, light on the floor  Your old coach still hangs by the door  Can early singing songs that we knew  Every small morning still sounds like"
+e2_cut30,ace_07_synthpop_s1.wav,07,15,3,0.2,0.056,"Thank you for watching and don't forget to like, comment, and subscribe for more videos!"
+e2_cut30,ace_07_synthpop_s2.wav,07,0,0,0.0,0.0,
+e2_cut30,ace_07_synthpop_s3.wav,07,19,19,1.0,0.043,"We are Neon, we are Gold, Hearts too loud to be controlled, Turn it up and let it shine."
+e2_cut30,ace_07_synthpop_s4.wav,07,12,12,1.0,0.067,"We are Neon, we are Gold, hearts too loud to be controlled."
+e2_cut30,ace_07_synthpop_s5.wav,07,43,41,0.953,0.774,"City lights are calling out my name Every street is going like a flame  I don't need a reason or a plan Tonight I'm running faster than I can  We are neon, we echo Hearts too loud to be controlled  Turn it up"
+e2_cut30,ace_07_synthpop_s6.wav,07,15,3,0.2,0.056,"Thank you for watching and don't forget to like, comment, and subscribe for more videos!"
+e2_cut30,ace_07_synthpop_s8.wav,07,0,0,0.0,0.0,"[""Every Street is Glowing Like a Flame""]"
+e2_cut30,ace_07_synthpop_s9.wav,07,39,37,0.949,0.771,"The city lights are calling out my name  Every street is glowing like a flame  I don't need a reason or a plan  Tonight I'm running faster than I can  We are neon, we are gold  Hearts to love"
+e2_cut30,ace_08_hiphop_s1.wav,08,47,40,0.851,0.755,I'm  Oh  Walk up early with a plan in my head  Turned every no window fuel instead late nights working why the city sleeps building something solid  Building something deep step by step. I'm on my way  Every grind gets me closer each day. You've been moving
+e2_cut30,ace_08_hiphop_s2.wav,08,35,29,0.829,0.674,"Man in my head, turn every no one confused  Late nights working, water city sleeps  Building something solid, building something deep  Step by step, I'm on my way  Every crime gets me closer each day"
+e2_cut30,ace_08_hiphop_s3.wav,08,49,43,0.878,0.811,"I woke up early with the plant in my head Turned every note when the fuel instead  Late nights working while the city sleeps Building something solid, building something  deep  Step by step I'm on my way Every grind gets me closer each day  Keep it moving, never slow"
+e2_cut30,ace_08_hiphop_s4.wav,08,0,0,0.0,0.0,
+e2_cut30,ace_08_hiphop_s5.wav,08,18,14,0.778,0.091,"Buildin' somethin' solid, building somethin' deep  Step by step, I'm on my way  Every grind hits me closer"
+e2_cut30,ace_08_hiphop_s6.wav,08,46,34,0.739,0.642,"Yeah, yeah, woke up early with a plant in my head Turned every dawn when the fuel is dead  Late nights working while the city sleeps Feelin' somethin' solid, feelin' somethin' deep  Step by step I'm on my way Every grind gets me closer each day"
+e2_cut30,ace_08_hiphop_s8.wav,08,40,27,0.675,0.54,"Oh-Oh I woke up early with a plant in my head, turned every no into fuel instead,  Late nights, workin, Y, the city sleeps, gulding somethin solid, gulding something deep.  Step by, step by, one wrong way, EVERY holding,"
+e2_cut30,ace_08_hiphop_s9.wav,08,0,0,0.0,0.0,
+e2_cut30,ace_09_hindi_ballad_s1.wav,09,19,11,0.579,0.478,"तरी आशी में सुभा की दूप है, तरी आखू में सारा रूप है, चलते चलते जो तु मिल गाय।"
+e2_cut30,ace_09_hindi_ballad_s2.wav,09,13,3,0.231,0.188,तरी आस्में सुब अकि दूपवरे तरी आखूमें सारा रूपवरे जलते चलते जो तु...
+e2_cut30,ace_09_hindi_ballad_s3.wav,09,13,6,0.462,0.375,तेरी हासी में सुवा की दोप है।  तेरी आखो में सारा रोप है।
+e2_cut30,ace_09_hindi_ballad_s4.wav,09,23,6,0.261,0.179,तरी आशिए मैं सुभा की दूप हैं।  तरी आखो में साधा रूब हैं।  चलते चलते जो तो में।  चलते चलते जो तो में
+e2_cut30,ace_09_hindi_ballad_s5.wav,09,19,10,0.526,0.435,तेरी हासी में सुबहा की दूप है।  तेरी आखो में सारा रूप है।  चलके चलते जो तू में लगाया।
+e2_cut30,ace_09_hindi_ballad_s6.wav,09,18,12,0.667,0.545,"तेरी हसी में सुबा की दूप है, तेरी आखो में सारा रूप है, चलते चलते जो तुमें राया।"
+e2_cut30,ace_09_hindi_ballad_s8.wav,09,18,9,0.5,0.409,"तरी हासी में सुभा की तुप है, तरी आखू में सारा रुप है, चलते चलते जो तुप मिलुगा।"
+e2_cut30,ace_09_hindi_ballad_s9.wav,09,18,7,0.389,0.318,तेरी हसी में सुबा क्ये दूपल है।  तेरी याखो में सारा रूपल है।  शलते चलते जो तुम लाए।
+e2_cut30,ace_10_rock_anthem_s1.wav,10,20,16,0.8,0.64,"I'm so hot, we're breaking through the noise  Thunder rolling, every hotter voice  No more waiting on the other side"
+e2_cut30,ace_10_rock_anthem_s2.wav,10,0,0,0.0,0.0,
+e2_cut30,ace_10_rock_anthem_s3.wav,10,11,11,1.0,0.154,"We won't fall, we won't fade, standing tall through the flames."
+e2_cut30,ace_10_rock_anthem_s4.wav,10,11,11,1.0,0.154,"We won't fall, we won't fade, standing tall through the flames."
+e2_cut30,ace_10_rock_anthem_s5.wav,10,11,2,0.182,0.077,"Thanks for watching, and I'll see you in the next video!"
+e2_cut30,ace_10_rock_anthem_s6.wav,10,9,4,0.444,0.0,"We will fall, we will fight, stand it tall"
+e2_cut30,ace_10_rock_anthem_s8.wav,10,29,22,0.759,0.583,"The end of high, we're breaking through the noise  Thunder rolling every heart of voice  No more waiting on the other side  Tonight the fire is burning it up"
+e2_cut30,ace_10_rock_anthem_s9.wav,10,16,7,0.438,0.0,"We won't fall, we won't face standing tall  We won't fall, we won't face standing tall"

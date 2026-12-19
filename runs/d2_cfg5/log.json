@@ -1,0 +1,76 @@
+{
+ "run": "d2_cfg5",
+ "dit": "acestep-v15-xl-sft",
+ "lm": "acestep-5Hz-lm-1.7B",
+ "settings": {
+  "steps": 50,
+  "cfg": 5.0,
+  "shift": 1.0,
+  "thinking": true,
+  "cot_caption": false,
+  "duration": 40.0,
+  "cot_language": true
+ },
+ "seeds": [
+  1,
+  2,
+  3,
+  4
+ ],
+ "ace_commit": "2e59c9d",
+ "clips": [
+  {
+   "id": "10",
+   "seed": 1,
+   "secs": 21.4,
+   "lm_metadata": {
+    "bpm": 140,
+    "duration": 40,
+    "keyscale": "E major",
+    "language": "unknown",
+    "timesignature": "4"
+   },
+   "file": "ace_10_rock_anthem_s1.wav"
+  },
+  {
+   "id": "10",
+   "seed": 2,
+   "secs": 21.4,
+   "lm_metadata": {
+    "bpm": 140,
+    "duration": 40,
+    "keyscale": "E major",
+    "language": "unknown",
+    "timesignature": "4"
+   },
+   "file": "ace_10_rock_anthem_s2.wav"
+  },
+  {
+   "id": "10",
+   "seed": 3,
+   "secs": 21.4,
+   "lm_metadata": {
+    "bpm": 140,
+    "duration": 40,
+    "keyscale": "E major",
+    "language": "unknown",
+    "timesignature": "4"
+   },
+   "file": "ace_10_rock_anthem_s3.wav"
+  },
+  {
+   "id": "10",
+   "seed": 4,
+   "secs": 21.4,
+   "lm_metadata": {
+    "bpm": 140,
+    "duration": 40,
+    "keyscale": "E major",
+    "language": "unknown",
+    "timesignature": "4"
+   },
+   "file": "ace_10_rock_anthem_s4.wav"
+  }
+ ],
+ "total_secs": 92.6
+}

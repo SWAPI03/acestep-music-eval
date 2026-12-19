@@ -1,0 +1,2121 @@
+{
+ "run": "i1_dcw",
+ "dit": "acestep-v15-xl-turbo",
+ "lm": "acestep-5Hz-lm-1.7B",
+ "settings": {
+  "steps": 8,
+  "cfg": 7.0,
+  "shift": 3.0,
+  "thinking": true,
+  "cot_caption": false,
+  "duration": 40.0,
+  "cot_language": true,
+  "prompts_file": "prompts.json",
+  "vae2": "scragvae",
+  "dcw": null,
+  "dcw_scaler": 0.02,
+  "dcw_high_scaler": 0.06
+ },
+ "seeds": [
+  30,
+  31,
+  32,
+  33,
+  34,
+  35,
+  36,
+  37,
+  38,
+  39,
+  40,
+  41,
+  42,
+  43,
+  44,
+  45
+ ],
+ "ace_commit": "2e59c9d",
+ "clips": [
+  {
+   "id": "01",
+   "seed": 30,
+   "secs": 11.9,
+   "lm_metadata": {
+    "bpm": 80,
+    "duration": 40,
+    "keyscale": "D minor",
+    "language": "unknown",
+    "timesignature": "4"
+   },
+   "file": "ace_01_lofi_s30.wav"
+  },
+  {
+   "id": "01",
+   "seed": 31,
+   "secs": 11.9,
+   "lm_metadata": {
+    "bpm": 80,
+    "duration": 40,
+    "keyscale": "D minor",
+    "language": "unknown",
+    "timesignature": "4"
+   },
+   "file": "ace_01_lofi_s31.wav"
+  },
+  {
+   "id": "01",
+   "seed": 32,
+   "secs": 11.9,
+   "lm_metadata": {
+    "bpm": 80,
+    "duration": 40,
+    "keyscale": "D minor",
+    "language": "unknown",
+    "timesignature": "4"
+   },
+   "file": "ace_01_lofi_s32.wav"
+  },
+  {
+   "id": "01",
+   "seed": 33,
+   "secs": 11.9,
+   "lm_metadata": {
+    "bpm": 80,
+    "duration": 40,
+    "keyscale": "D minor",
+    "language": "unknown",
+    "timesignature": "4"
+   },
+   "file": "ace_01_lofi_s33.wav"
+  },
+  {
+   "id": "01",
+   "seed": 34,
+   "secs": 11.9,
+   "lm_metadata": {
+    "bpm": 80,
+    "duration": 40,
+    "keyscale": "D minor",
+    "language": "unknown",
+    "timesignature": "4"
+   },
+   "file": "ace_01_lofi_s34.wav"
+  },
+  {
+   "id": "01",
+   "seed": 35,
+   "secs": 11.9,
+   "lm_metadata": {
+    "bpm": 80,
+    "duration": 40,
+    "keyscale": "D minor",
+    "language": "unknown",
+    "timesignature": "4"
+   },
+   "file": "ace_01_lofi_s35.wav"
+  },
+  {
+   "id": "01",
+   "seed": 36,
+   "secs": 11.9,
+   "lm_metadata": {
+    "bpm": 80,
+    "duration": 40,
+    "keyscale": "D minor",
+    "language": "unknown",
+    "timesignature": "4"
+   },
+   "file": "ace_01_lofi_s36.wav"
+  },
+  {
+   "id": "01",
+   "seed": 37,
+   "secs": 11.9,
+   "lm_metadata": {
+    "bpm": 80,
+    "duration": 40,
+    "keyscale": "D minor",
+    "language": "unknown",
+    "timesignature": "4"
+   },
+   "file": "ace_01_lofi_s37.wav"
+  },
+  {
+   "id": "01",
+   "seed": 38,
+   "secs": 8.5,
+   "lm_metadata": {
+    "bpm": 80,
+    "duration": 40,
+    "keyscale": "D minor",
+    "language": "unknown",
+    "timesignature": "4"
+   },
+   "file": "ace_01_lofi_s38.wav"
+  },
+  {
+   "id": "01",
+   "seed": 39,
+   "secs": 8.5,
+   "lm_metadata": {
+    "bpm": 80,
+    "duration": 40,
+    "keyscale": "D minor",
+    "language": "unknown",
+    "timesignature": "4"
+   },
+   "file": "ace_01_lofi_s39.wav"
+  },
+  {
+   "id": "01",
+   "seed": 40,
+   "secs": 8.5,
+   "lm_metadata": {
+    "bpm": 80,
+    "duration": 40,
+    "keyscale": "D minor",
+    "language": "unknown",
+    "timesignature": "4"
+   },
+   "file": "ace_01_lofi_s40.wav"
+  },
+  {
+   "id": "01",
+   "seed": 41,
+   "secs": 8.5,
+   "lm_metadata": {
+    "bpm": 80,
+    "duration": 40,
+    "keyscale": "D minor",
+    "language": "unknown",
+    "timesignature": "4"
+   },
+   "file": "ace_01_lofi_s41.wav"
+  },
+  {
+   "id": "01",
+   "seed": 42,
+   "secs": 8.5,
+   "lm_metadata": {
+    "bpm": 80,
+    "duration": 40,
+    "keyscale": "D minor",
+    "language": "unknown",
+    "timesignature": "4"
+   },
+   "file": "ace_01_lofi_s42.wav"
+  },
+  {
+   "id": "01",
+   "seed": 43,
+   "secs": 8.5,
+   "lm_metadata": {
+    "bpm": 80,
+    "duration": 40,
+    "keyscale": "D minor",
+    "language": "unknown",
+    "timesignature": "4"
+   },
+   "file": "ace_01_lofi_s43.wav"
+  },
+  {
+   "id": "01",
+   "seed": 44,
+   "secs": 8.5,
+   "lm_metadata": {
+    "bpm": 80,
+    "duration": 40,
+    "keyscale": "D minor",
+    "language": "unknown",
+    "timesignature": "4"
+   },
+   "file": "ace_01_lofi_s44.wav"
+  },
+  {
+   "id": "01",
+   "seed": 45,
+   "secs": 8.5,
+   "lm_metadata": {
+    "bpm": 80,
+    "duration": 40,
+    "keyscale": "D minor",
+    "language": "unknown",
+    "timesignature": "4"
+   },
+   "file": "ace_01_lofi_s45.wav"
+  },
+  {
+   "id": "02",
+   "seed": 30,
+   "secs": 8.2,
+   "lm_metadata": {
+    "bpm": 90,
+    "duration": 40,
+    "keyscale": "C minor",
+    "language": "unknown",
+    "timesignature": "4"
+   },
+   "file": "ace_02_trailer_s30.wav"
+  },
+  {
+   "id": "02",
+   "seed": 31,
+   "secs": 8.2,
+   "lm_metadata": {
+    "bpm": 90,
+    "duration": 40,
+    "keyscale": "C minor",
+    "language": "unknown",
+    "timesignature": "4"
+   },
+   "file": "ace_02_trailer_s31.wav"
+  },
+  {
+   "id": "02",
+   "seed": 32,
+   "secs": 8.2,
+   "lm_metadata": {
+    "bpm": 90,
+    "duration": 40,
+    "keyscale": "C minor",
+    "language": "unknown",
+    "timesignature": "4"
+   },
+   "file": "ace_02_trailer_s32.wav"
+  },
+  {
+   "id": "02",
+   "seed": 33,
+   "secs": 8.2,
+   "lm_metadata": {
+    "bpm": 90,
+    "duration": 40,
+    "keyscale": "C minor",
+    "language": "unknown",
+    "timesignature": "4"
+   },
+   "file": "ace_02_trailer_s33.wav"
+  },
+  {
+   "id": "02",
+   "seed": 34,
+   "secs": 8.2,
+   "lm_metadata": {
+    "bpm": 90,
+    "duration": 40,
+    "keyscale": "C minor",
+    "language": "unknown",
+    "timesignature": "4"
+   },
+   "file": "ace_02_trailer_s34.wav"
+  },
+  {
+   "id": "02",
+   "seed": 35,
+   "secs": 8.2,
+   "lm_metadata": {
+    "bpm": 90,
+    "duration": 40,
+    "keyscale": "C minor",
+    "language": "unknown",
+    "timesignature": "4"
+   },
+   "file": "ace_02_trailer_s35.wav"
+  },
+  {
+   "id": "02",
+   "seed": 36,
+   "secs": 8.2,
+   "lm_metadata": {
+    "bpm": 90,
+    "duration": 40,
+    "keyscale": "C minor",
+    "language": "unknown",
+    "timesignature": "4"
+   },
+   "file": "ace_02_trailer_s36.wav"
+  },
+  {
+   "id": "02",
+   "seed": 37,
+   "secs": 8.2,
+   "lm_metadata": {
+    "bpm": 90,
+    "duration": 40,
+    "keyscale": "C minor",
+    "language": "unknown",
+    "timesignature": "4"
+   },
+   "file": "ace_02_trailer_s37.wav"
+  },
+  {
+   "id": "02",
+   "seed": 38,
+   "secs": 8.1,
+   "lm_metadata": {
+    "bpm": 90,
+    "duration": 40,
+    "keyscale": "C minor",
+    "language": "unknown",
+    "timesignature": "4"
+   },
+   "file": "ace_02_trailer_s38.wav"
+  },
+  {
+   "id": "02",
+   "seed": 39,
+   "secs": 8.1,
+   "lm_metadata": {
+    "bpm": 90,
+    "duration": 40,
+    "keyscale": "C minor",
+    "language": "unknown",
+    "timesignature": "4"
+   },
+   "file": "ace_02_trailer_s39.wav"
+  },
+  {
+   "id": "02",
+   "seed": 40,
+   "secs": 8.1,
+   "lm_metadata": {
+    "bpm": 90,
+    "duration": 40,
+    "keyscale": "C minor",
+    "language": "unknown",
+    "timesignature": "4"
+   },
+   "file": "ace_02_trailer_s40.wav"
+  },
+  {
+   "id": "02",
+   "seed": 41,
+   "secs": 8.1,
+   "lm_metadata": {
+    "bpm": 90,
+    "duration": 40,
+    "keyscale": "C minor",
+    "language": "unknown",
+    "timesignature": "4"
+   },
+   "file": "ace_02_trailer_s41.wav"
+  },
+  {
+   "id": "02",
+   "seed": 42,
+   "secs": 8.1,
+   "lm_metadata": {
+    "bpm": 90,
+    "duration": 40,
+    "keyscale": "C minor",
+    "language": "unknown",
+    "timesignature": "4"
+   },
+   "file": "ace_02_trailer_s42.wav"
+  },
+  {
+   "id": "02",
+   "seed": 43,
+   "secs": 8.1,
+   "lm_metadata": {
+    "bpm": 90,
+    "duration": 40,
+    "keyscale": "C minor",
+    "language": "unknown",
+    "timesignature": "4"
+   },
+   "file": "ace_02_trailer_s43.wav"
+  },
+  {
+   "id": "02",
+   "seed": 44,
+   "secs": 8.1,
+   "lm_metadata": {
+    "bpm": 90,
+    "duration": 40,
+    "keyscale": "C minor",
+    "language": "unknown",
+    "timesignature": "4"
+   },
+   "file": "ace_02_trailer_s44.wav"
+  },
+  {
+   "id": "02",
+   "seed": 45,
+   "secs": 8.1,
+   "lm_metadata": {
+    "bpm": 90,
+    "duration": 40,
+    "keyscale": "C minor",
+    "language": "unknown",
+    "timesignature": "4"
+   },
+   "file": "ace_02_trailer_s45.wav"
+  },
+  {
+   "id": "03",
+   "seed": 30,
+   "secs": 8.3,
+   "lm_metadata": {
+    "bpm": 128,
+    "duration": 40,
+    "keyscale": "F major",
+    "language": "en",
+    "timesignature": "4"
+   },
+   "file": "ace_03_future_bass_vlog_s30.wav"
+  },
+  {
+   "id": "03",
+   "seed": 31,
+   "secs": 8.3,
+   "lm_metadata": {
+    "bpm": 128,
+    "duration": 40,
+    "keyscale": "F major",
+    "language": "en",
+    "timesignature": "4"
+   },
+   "file": "ace_03_future_bass_vlog_s31.wav"
+  },
+  {
+   "id": "03",
+   "seed": 32,
+   "secs": 8.3,
+   "lm_metadata": {
+    "bpm": 128,
+    "duration": 40,
+    "keyscale": "F major",
+    "language": "en",
+    "timesignature": "4"
+   },
+   "file": "ace_03_future_bass_vlog_s32.wav"
+  },
+  {
+   "id": "03",
+   "seed": 33,
+   "secs": 8.3,
+   "lm_metadata": {
+    "bpm": 128,
+    "duration": 40,
+    "keyscale": "F major",
+    "language": "en",
+    "timesignature": "4"
+   },
+   "file": "ace_03_future_bass_vlog_s33.wav"
+  },
+  {
+   "id": "03",
+   "seed": 34,
+   "secs": 8.3,
+   "lm_metadata": {
+    "bpm": 128,
+    "duration": 40,
+    "keyscale": "F major",
+    "language": "en",
+    "timesignature": "4"
+   },
+   "file": "ace_03_future_bass_vlog_s34.wav"
+  },
+  {
+   "id": "03",
+   "seed": 35,
+   "secs": 8.3,
+   "lm_metadata": {
+    "bpm": 128,
+    "duration": 40,
+    "keyscale": "F major",
+    "language": "en",
+    "timesignature": "4"
+   },
+   "file": "ace_03_future_bass_vlog_s35.wav"
+  },
+  {
+   "id": "03",
+   "seed": 36,
+   "secs": 8.3,
+   "lm_metadata": {
+    "bpm": 128,
+    "duration": 40,
+    "keyscale": "F major",
+    "language": "en",
+    "timesignature": "4"
+   },
+   "file": "ace_03_future_bass_vlog_s36.wav"
+  },
+  {
+   "id": "03",
+   "seed": 37,
+   "secs": 8.3,
+   "lm_metadata": {
+    "bpm": 128,
+    "duration": 40,
+    "keyscale": "F major",
+    "language": "en",
+    "timesignature": "4"
+   },
+   "file": "ace_03_future_bass_vlog_s37.wav"
+  },
+  {
+   "id": "03",
+   "seed": 38,
+   "secs": 8.2,
+   "lm_metadata": {
+    "bpm": 128,
+    "duration": 40,
+    "keyscale": "F major",
+    "language": "en",
+    "timesignature": "4"
+   },
+   "file": "ace_03_future_bass_vlog_s38.wav"
+  },
+  {
+   "id": "03",
+   "seed": 39,
+   "secs": 8.2,
+   "lm_metadata": {
+    "bpm": 128,
+    "duration": 40,
+    "keyscale": "F major",
+    "language": "en",
+    "timesignature": "4"
+   },
+   "file": "ace_03_future_bass_vlog_s39.wav"
+  },
+  {
+   "id": "03",
+   "seed": 40,
+   "secs": 8.2,
+   "lm_metadata": {
+    "bpm": 128,
+    "duration": 40,
+    "keyscale": "F major",
+    "language": "en",
+    "timesignature": "4"
+   },
+   "file": "ace_03_future_bass_vlog_s40.wav"
+  },
+  {
+   "id": "03",
+   "seed": 41,
+   "secs": 8.2,
+   "lm_metadata": {
+    "bpm": 128,
+    "duration": 40,
+    "keyscale": "F major",
+    "language": "en",
+    "timesignature": "4"
+   },
+   "file": "ace_03_future_bass_vlog_s41.wav"
+  },
+  {
+   "id": "03",
+   "seed": 42,
+   "secs": 8.2,
+   "lm_metadata": {
+    "bpm": 128,
+    "duration": 40,
+    "keyscale": "F major",
+    "language": "en",
+    "timesignature": "4"
+   },
+   "file": "ace_03_future_bass_vlog_s42.wav"
+  },
+  {
+   "id": "03",
+   "seed": 43,
+   "secs": 8.2,
+   "lm_metadata": {
+    "bpm": 128,
+    "duration": 40,
+    "keyscale": "F major",
+    "language": "en",
+    "timesignature": "4"
+   },
+   "file": "ace_03_future_bass_vlog_s43.wav"
+  },
+  {
+   "id": "03",
+   "seed": 44,
+   "secs": 8.2,
+   "lm_metadata": {
+    "bpm": 128,
+    "duration": 40,
+    "keyscale": "F major",
+    "language": "en",
+    "timesignature": "4"
+   },
+   "file": "ace_03_future_bass_vlog_s44.wav"
+  },
+  {
+   "id": "03",
+   "seed": 45,
+   "secs": 8.2,
+   "lm_metadata": {
+    "bpm": 128,
+    "duration": 40,
+    "keyscale": "F major",
+    "language": "en",
+    "timesignature": "4"
+   },
+   "file": "ace_03_future_bass_vlog_s45.wav"
+  },
+  {
+   "id": "04",
+   "seed": 30,
+   "secs": 8.4,
+   "lm_metadata": {
+    "bpm": 110,
+    "duration": 40,
+    "keyscale": "G major",
+    "language": "unknown",
+    "timesignature": "4"
+   },
+   "file": "ace_04_tech_ad_s30.wav"
+  },
+  {
+   "id": "04",
+   "seed": 31,
+   "secs": 8.4,
+   "lm_metadata": {
+    "bpm": 110,
+    "duration": 40,
+    "keyscale": "G major",
+    "language": "unknown",
+    "timesignature": "4"
+   },
+   "file": "ace_04_tech_ad_s31.wav"
+  },
+  {
+   "id": "04",
+   "seed": 32,
+   "secs": 8.4,
+   "lm_metadata": {
+    "bpm": 110,
+    "duration": 40,
+    "keyscale": "G major",
+    "language": "unknown",
+    "timesignature": "4"
+   },
+   "file": "ace_04_tech_ad_s32.wav"
+  },
+  {
+   "id": "04",
+   "seed": 33,
+   "secs": 8.4,
+   "lm_metadata": {
+    "bpm": 110,
+    "duration": 40,
+    "keyscale": "G major",
+    "language": "unknown",
+    "timesignature": "4"
+   },
+   "file": "ace_04_tech_ad_s33.wav"
+  },
+  {
+   "id": "04",
+   "seed": 34,
+   "secs": 8.4,
+   "lm_metadata": {
+    "bpm": 110,
+    "duration": 40,
+    "keyscale": "G major",
+    "language": "unknown",
+    "timesignature": "4"
+   },
+   "file": "ace_04_tech_ad_s34.wav"
+  },
+  {
+   "id": "04",
+   "seed": 35,
+   "secs": 8.4,
+   "lm_metadata": {
+    "bpm": 110,
+    "duration": 40,
+    "keyscale": "G major",
+    "language": "unknown",
+    "timesignature": "4"
+   },
+   "file": "ace_04_tech_ad_s35.wav"
+  },
+  {
+   "id": "04",
+   "seed": 36,
+   "secs": 8.4,
+   "lm_metadata": {
+    "bpm": 110,
+    "duration": 40,
+    "keyscale": "G major",
+    "language": "unknown",
+    "timesignature": "4"
+   },
+   "file": "ace_04_tech_ad_s36.wav"
+  },
+  {
+   "id": "04",
+   "seed": 37,
+   "secs": 8.4,
+   "lm_metadata": {
+    "bpm": 110,
+    "duration": 40,
+    "keyscale": "G major",
+    "language": "unknown",
+    "timesignature": "4"
+   },
+   "file": "ace_04_tech_ad_s37.wav"
+  },
+  {
+   "id": "04",
+   "seed": 38,
+   "secs": 8.4,
+   "lm_metadata": {
+    "bpm": 110,
+    "duration": 40,
+    "keyscale": "G major",
+    "language": "unknown",
+    "timesignature": "4"
+   },
+   "file": "ace_04_tech_ad_s38.wav"
+  },
+  {
+   "id": "04",
+   "seed": 39,
+   "secs": 8.4,
+   "lm_metadata": {
+    "bpm": 110,
+    "duration": 40,
+    "keyscale": "G major",
+    "language": "unknown",
+    "timesignature": "4"
+   },
+   "file": "ace_04_tech_ad_s39.wav"
+  },
+  {
+   "id": "04",
+   "seed": 40,
+   "secs": 8.4,
+   "lm_metadata": {
+    "bpm": 110,
+    "duration": 40,
+    "keyscale": "G major",
+    "language": "unknown",
+    "timesignature": "4"
+   },
+   "file": "ace_04_tech_ad_s40.wav"
+  },
+  {
+   "id": "04",
+   "seed": 41,
+   "secs": 8.4,
+   "lm_metadata": {
+    "bpm": 110,
+    "duration": 40,
+    "keyscale": "G major",
+    "language": "unknown",
+    "timesignature": "4"
+   },
+   "file": "ace_04_tech_ad_s41.wav"
+  },
+  {
+   "id": "04",
+   "seed": 42,
+   "secs": 8.4,
+   "lm_metadata": {
+    "bpm": 110,
+    "duration": 40,
+    "keyscale": "G major",
+    "language": "unknown",
+    "timesignature": "4"
+   },
+   "file": "ace_04_tech_ad_s42.wav"
+  },
+  {
+   "id": "04",
+   "seed": 43,
+   "secs": 8.4,
+   "lm_metadata": {
+    "bpm": 110,
+    "duration": 40,
+    "keyscale": "G major",
+    "language": "unknown",
+    "timesignature": "4"
+   },
+   "file": "ace_04_tech_ad_s43.wav"
+  },
+  {
+   "id": "04",
+   "seed": 44,
+   "secs": 8.4,
+   "lm_metadata": {
+    "bpm": 110,
+    "duration": 40,
+    "keyscale": "G major",
+    "language": "unknown",
+    "timesignature": "4"
+   },
+   "file": "ace_04_tech_ad_s44.wav"
+  },
+  {
+   "id": "04",
+   "seed": 45,
+   "secs": 8.4,
+   "lm_metadata": {
+    "bpm": 110,
+    "duration": 40,
+    "keyscale": "G major",
+    "language": "unknown",
+    "timesignature": "4"
+   },
+   "file": "ace_04_tech_ad_s45.wav"
+  },
+  {
+   "id": "05",
+   "seed": 30,
+   "secs": 8.4,
+   "lm_metadata": {
+    "bpm": 120,
+    "duration": 40,
+    "keyscale": "Bb major",
+    "language": "unknown",
+    "timesignature": "4"
+   },
+   "file": "ace_05_jazz_cafe_s30.wav"
+  },
+  {
+   "id": "05",
+   "seed": 31,
+   "secs": 8.4,
+   "lm_metadata": {
+    "bpm": 120,
+    "duration": 40,
+    "keyscale": "Bb major",
+    "language": "unknown",
+    "timesignature": "4"
+   },
+   "file": "ace_05_jazz_cafe_s31.wav"
+  },
+  {
+   "id": "05",
+   "seed": 32,
+   "secs": 8.4,
+   "lm_metadata": {
+    "bpm": 120,
+    "duration": 40,
+    "keyscale": "Bb major",
+    "language": "unknown",
+    "timesignature": "4"
+   },
+   "file": "ace_05_jazz_cafe_s32.wav"
+  },
+  {
+   "id": "05",
+   "seed": 33,
+   "secs": 8.4,
+   "lm_metadata": {
+    "bpm": 120,
+    "duration": 40,
+    "keyscale": "Bb major",
+    "language": "unknown",
+    "timesignature": "4"
+   },
+   "file": "ace_05_jazz_cafe_s33.wav"
+  },
+  {
+   "id": "05",
+   "seed": 34,
+   "secs": 8.4,
+   "lm_metadata": {
+    "bpm": 120,
+    "duration": 40,
+    "keyscale": "Bb major",
+    "language": "unknown",
+    "timesignature": "4"
+   },
+   "file": "ace_05_jazz_cafe_s34.wav"
+  },
+  {
+   "id": "05",
+   "seed": 35,
+   "secs": 8.4,
+   "lm_metadata": {
+    "bpm": 120,
+    "duration": 40,
+    "keyscale": "Bb major",
+    "language": "unknown",
+    "timesignature": "4"
+   },
+   "file": "ace_05_jazz_cafe_s35.wav"
+  },
+  {
+   "id": "05",
+   "seed": 36,
+   "secs": 8.4,
+   "lm_metadata": {
+    "bpm": 120,
+    "duration": 40,
+    "keyscale": "Bb major",
+    "language": "unknown",
+    "timesignature": "4"
+   },
+   "file": "ace_05_jazz_cafe_s36.wav"
+  },
+  {
+   "id": "05",
+   "seed": 37,
+   "secs": 8.4,
+   "lm_metadata": {
+    "bpm": 120,
+    "duration": 40,
+    "keyscale": "Bb major",
+    "language": "unknown",
+    "timesignature": "4"
+   },
+   "file": "ace_05_jazz_cafe_s37.wav"
+  },
+  {
+   "id": "05",
+   "seed": 38,
+   "secs": 8.3,
+   "lm_metadata": {
+    "bpm": 120,
+    "duration": 40,
+    "keyscale": "Bb major",
+    "language": "unknown",
+    "timesignature": "4"
+   },
+   "file": "ace_05_jazz_cafe_s38.wav"
+  },
+  {
+   "id": "05",
+   "seed": 39,
+   "secs": 8.3,
+   "lm_metadata": {
+    "bpm": 120,
+    "duration": 40,
+    "keyscale": "Bb major",
+    "language": "unknown",
+    "timesignature": "4"
+   },
+   "file": "ace_05_jazz_cafe_s39.wav"
+  },
+  {
+   "id": "05",
+   "seed": 40,
+   "secs": 8.3,
+   "lm_metadata": {
+    "bpm": 120,
+    "duration": 40,
+    "keyscale": "Bb major",
+    "language": "unknown",
+    "timesignature": "4"
+   },
+   "file": "ace_05_jazz_cafe_s40.wav"
+  },
+  {
+   "id": "05",
+   "seed": 41,
+   "secs": 8.3,
+   "lm_metadata": {
+    "bpm": 120,
+    "duration": 40,
+    "keyscale": "Bb major",
+    "language": "unknown",
+    "timesignature": "4"
+   },
+   "file": "ace_05_jazz_cafe_s41.wav"
+  },
+  {
+   "id": "05",
+   "seed": 42,
+   "secs": 8.3,
+   "lm_metadata": {
+    "bpm": 120,
+    "duration": 40,
+    "keyscale": "Bb major",
+    "language": "unknown",
+    "timesignature": "4"
+   },
+   "file": "ace_05_jazz_cafe_s42.wav"
+  },
+  {
+   "id": "05",
+   "seed": 43,
+   "secs": 8.3,
+   "lm_metadata": {
+    "bpm": 120,
+    "duration": 40,
+    "keyscale": "Bb major",
+    "language": "unknown",
+    "timesignature": "4"
+   },
+   "file": "ace_05_jazz_cafe_s43.wav"
+  },
+  {
+   "id": "05",
+   "seed": 44,
+   "secs": 8.3,
+   "lm_metadata": {
+    "bpm": 120,
+    "duration": 40,
+    "keyscale": "Bb major",
+    "language": "unknown",
+    "timesignature": "4"
+   },
+   "file": "ace_05_jazz_cafe_s44.wav"
+  },
+  {
+   "id": "05",
+   "seed": 45,
+   "secs": 8.3,
+   "lm_metadata": {
+    "bpm": 120,
+    "duration": 40,
+    "keyscale": "Bb major",
+    "language": "unknown",
+    "timesignature": "4"
+   },
+   "file": "ace_05_jazz_cafe_s45.wav"
+  },
+  {
+   "id": "06",
+   "seed": 30,
+   "secs": 8.4,
+   "lm_metadata": {
+    "bpm": 96,
+    "duration": 40,
+    "keyscale": "D major",
+    "language": "unknown",
+    "timesignature": "4"
+   },
+   "file": "ace_06_folk_s30.wav"
+  },
+  {
+   "id": "06",
+   "seed": 31,
+   "secs": 8.4,
+   "lm_metadata": {
+    "bpm": 96,
+    "duration": 40,
+    "keyscale": "D major",
+    "language": "unknown",
+    "timesignature": "4"
+   },
+   "file": "ace_06_folk_s31.wav"
+  },
+  {
+   "id": "06",
+   "seed": 32,
+   "secs": 8.4,
+   "lm_metadata": {
+    "bpm": 96,
+    "duration": 40,
+    "keyscale": "D major",
+    "language": "unknown",
+    "timesignature": "4"
+   },
+   "file": "ace_06_folk_s32.wav"
+  },
+  {
+   "id": "06",
+   "seed": 33,
+   "secs": 8.4,
+   "lm_metadata": {
+    "bpm": 96,
+    "duration": 40,
+    "keyscale": "D major",
+    "language": "unknown",
+    "timesignature": "4"
+   },
+   "file": "ace_06_folk_s33.wav"
+  },
+  {
+   "id": "06",
+   "seed": 34,
+   "secs": 8.4,
+   "lm_metadata": {
+    "bpm": 96,
+    "duration": 40,
+    "keyscale": "D major",
+    "language": "unknown",
+    "timesignature": "4"
+   },
+   "file": "ace_06_folk_s34.wav"
+  },
+  {
+   "id": "06",
+   "seed": 35,
+   "secs": 8.4,
+   "lm_metadata": {
+    "bpm": 96,
+    "duration": 40,
+    "keyscale": "D major",
+    "language": "unknown",
+    "timesignature": "4"
+   },
+   "file": "ace_06_folk_s35.wav"
+  },
+  {
+   "id": "06",
+   "seed": 36,
+   "secs": 8.4,
+   "lm_metadata": {
+    "bpm": 96,
+    "duration": 40,
+    "keyscale": "D major",
+    "language": "unknown",
+    "timesignature": "4"
+   },
+   "file": "ace_06_folk_s36.wav"
+  },
+  {
+   "id": "06",
+   "seed": 37,
+   "secs": 8.4,
+   "lm_metadata": {
+    "bpm": 96,
+    "duration": 40,
+    "keyscale": "D major",
+    "language": "unknown",
+    "timesignature": "4"
+   },
+   "file": "ace_06_folk_s37.wav"
+  },
+  {
+   "id": "06",
+   "seed": 38,
+   "secs": 8.4,
+   "lm_metadata": {
+    "bpm": 96,
+    "duration": 40,
+    "keyscale": "D major",
+    "language": "unknown",
+    "timesignature": "4"
+   },
+   "file": "ace_06_folk_s38.wav"
+  },
+  {
+   "id": "06",
+   "seed": 39,
+   "secs": 8.4,
+   "lm_metadata": {
+    "bpm": 96,
+    "duration": 40,
+    "keyscale": "D major",
+    "language": "unknown",
+    "timesignature": "4"
+   },
+   "file": "ace_06_folk_s39.wav"
+  },
+  {
+   "id": "06",
+   "seed": 40,
+   "secs": 8.4,
+   "lm_metadata": {
+    "bpm": 96,
+    "duration": 40,
+    "keyscale": "D major",
+    "language": "unknown",
+    "timesignature": "4"
+   },
+   "file": "ace_06_folk_s40.wav"
+  },
+  {
+   "id": "06",
+   "seed": 41,
+   "secs": 8.4,
+   "lm_metadata": {
+    "bpm": 96,
+    "duration": 40,
+    "keyscale": "D major",
+    "language": "unknown",
+    "timesignature": "4"
+   },
+   "file": "ace_06_folk_s41.wav"
+  },
+  {
+   "id": "06",
+   "seed": 42,
+   "secs": 8.4,
+   "lm_metadata": {
+    "bpm": 96,
+    "duration": 40,
+    "keyscale": "D major",
+    "language": "unknown",
+    "timesignature": "4"
+   },
+   "file": "ace_06_folk_s42.wav"
+  },
+  {
+   "id": "06",
+   "seed": 43,
+   "secs": 8.4,
+   "lm_metadata": {
+    "bpm": 96,
+    "duration": 40,
+    "keyscale": "D major",
+    "language": "unknown",
+    "timesignature": "4"
+   },
+   "file": "ace_06_folk_s43.wav"
+  },
+  {
+   "id": "06",
+   "seed": 44,
+   "secs": 8.4,
+   "lm_metadata": {
+    "bpm": 96,
+    "duration": 40,
+    "keyscale": "D major",
+    "language": "unknown",
+    "timesignature": "4"
+   },
+   "file": "ace_06_folk_s44.wav"
+  },
+  {
+   "id": "06",
+   "seed": 45,
+   "secs": 8.4,
+   "lm_metadata": {
+    "bpm": 96,
+    "duration": 40,
+    "keyscale": "D major",
+    "language": "unknown",
+    "timesignature": "4"
+   },
+   "file": "ace_06_folk_s45.wav"
+  },
+  {
+   "id": "07",
+   "seed": 30,
+   "secs": 8.5,
+   "lm_metadata": {
+    "bpm": 118,
+    "duration": 40,
+    "keyscale": "A minor",
+    "language": "unknown",
+    "timesignature": "4"
+   },
+   "file": "ace_07_synthpop_s30.wav"
+  },
+  {
+   "id": "07",
+   "seed": 31,
+   "secs": 8.5,
+   "lm_metadata": {
+    "bpm": 118,
+    "duration": 40,
+    "keyscale": "A minor",
+    "language": "unknown",
+    "timesignature": "4"
+   },
+   "file": "ace_07_synthpop_s31.wav"
+  },
+  {
+   "id": "07",
+   "seed": 32,
+   "secs": 8.5,
+   "lm_metadata": {
+    "bpm": 118,
+    "duration": 40,
+    "keyscale": "A minor",
+    "language": "unknown",
+    "timesignature": "4"
+   },
+   "file": "ace_07_synthpop_s32.wav"
+  },
+  {
+   "id": "07",
+   "seed": 33,
+   "secs": 8.5,
+   "lm_metadata": {
+    "bpm": 118,
+    "duration": 40,
+    "keyscale": "A minor",
+    "language": "unknown",
+    "timesignature": "4"
+   },
+   "file": "ace_07_synthpop_s33.wav"
+  },
+  {
+   "id": "07",
+   "seed": 34,
+   "secs": 8.5,
+   "lm_metadata": {
+    "bpm": 118,
+    "duration": 40,
+    "keyscale": "A minor",
+    "language": "unknown",
+    "timesignature": "4"
+   },
+   "file": "ace_07_synthpop_s34.wav"
+  },
+  {
+   "id": "07",
+   "seed": 35,
+   "secs": 8.5,
+   "lm_metadata": {
+    "bpm": 118,
+    "duration": 40,
+    "keyscale": "A minor",
+    "language": "unknown",
+    "timesignature": "4"
+   },
+   "file": "ace_07_synthpop_s35.wav"
+  },
+  {
+   "id": "07",
+   "seed": 36,
+   "secs": 8.5,
+   "lm_metadata": {
+    "bpm": 118,
+    "duration": 40,
+    "keyscale": "A minor",
+    "language": "unknown",
+    "timesignature": "4"
+   },
+   "file": "ace_07_synthpop_s36.wav"
+  },
+  {
+   "id": "07",
+   "seed": 37,
+   "secs": 8.5,
+   "lm_metadata": {
+    "bpm": 118,
+    "duration": 40,
+    "keyscale": "A minor",
+    "language": "unknown",
+    "timesignature": "4"
+   },
+   "file": "ace_07_synthpop_s37.wav"
+  },
+  {
+   "id": "07",
+   "seed": 38,
+   "secs": 8.5,
+   "lm_metadata": {
+    "bpm": 118,
+    "duration": 40,
+    "keyscale": "A minor",
+    "language": "unknown",
+    "timesignature": "4"
+   },
+   "file": "ace_07_synthpop_s38.wav"
+  },
+  {
+   "id": "07",
+   "seed": 39,
+   "secs": 8.5,
+   "lm_metadata": {
+    "bpm": 118,
+    "duration": 40,
+    "keyscale": "A minor",
+    "language": "unknown",
+    "timesignature": "4"
+   },
+   "file": "ace_07_synthpop_s39.wav"
+  },
+  {
+   "id": "07",
+   "seed": 40,
+   "secs": 8.5,
+   "lm_metadata": {
+    "bpm": 118,
+    "duration": 40,
+    "keyscale": "A minor",
+    "language": "unknown",
+    "timesignature": "4"
+   },
+   "file": "ace_07_synthpop_s40.wav"
+  },
+  {
+   "id": "07",
+   "seed": 41,
+   "secs": 8.5,
+   "lm_metadata": {
+    "bpm": 118,
+    "duration": 40,
+    "keyscale": "A minor",
+    "language": "unknown",
+    "timesignature": "4"
+   },
+   "file": "ace_07_synthpop_s41.wav"
+  },
+  {
+   "id": "07",
+   "seed": 42,
+   "secs": 8.5,
+   "lm_metadata": {
+    "bpm": 118,
+    "duration": 40,
+    "keyscale": "A minor",
+    "language": "unknown",
+    "timesignature": "4"
+   },
+   "file": "ace_07_synthpop_s42.wav"
+  },
+  {
+   "id": "07",
+   "seed": 43,
+   "secs": 8.5,
+   "lm_metadata": {
+    "bpm": 118,
+    "duration": 40,
+    "keyscale": "A minor",
+    "language": "unknown",
+    "timesignature": "4"
+   },
+   "file": "ace_07_synthpop_s43.wav"
+  },
+  {
+   "id": "07",
+   "seed": 44,
+   "secs": 8.5,
+   "lm_metadata": {
+    "bpm": 118,
+    "duration": 40,
+    "keyscale": "A minor",
+    "language": "unknown",
+    "timesignature": "4"
+   },
+   "file": "ace_07_synthpop_s44.wav"
+  },
+  {
+   "id": "07",
+   "seed": 45,
+   "secs": 8.5,
+   "lm_metadata": {
+    "bpm": 118,
+    "duration": 40,
+    "keyscale": "A minor",
+    "language": "unknown",
+    "timesignature": "4"
+   },
+   "file": "ace_07_synthpop_s45.wav"
+  },
+  {
+   "id": "08",
+   "seed": 30,
+   "secs": 8.5,
+   "lm_metadata": {
+    "bpm": 90,
+    "duration": 40,
+    "keyscale": "E minor",
+    "language": "unknown",
+    "timesignature": "4"
+   },
+   "file": "ace_08_hiphop_s30.wav"
+  },
+  {
+   "id": "08",
+   "seed": 31,
+   "secs": 8.5,
+   "lm_metadata": {
+    "bpm": 90,
+    "duration": 40,
+    "keyscale": "E minor",
+    "language": "unknown",
+    "timesignature": "4"
+   },
+   "file": "ace_08_hiphop_s31.wav"
+  },
+  {
+   "id": "08",
+   "seed": 32,
+   "secs": 8.5,
+   "lm_metadata": {
+    "bpm": 90,
+    "duration": 40,
+    "keyscale": "E minor",
+    "language": "unknown",
+    "timesignature": "4"
+   },
+   "file": "ace_08_hiphop_s32.wav"
+  },
+  {
+   "id": "08",
+   "seed": 33,
+   "secs": 8.5,
+   "lm_metadata": {
+    "bpm": 90,
+    "duration": 40,
+    "keyscale": "E minor",
+    "language": "unknown",
+    "timesignature": "4"
+   },
+   "file": "ace_08_hiphop_s33.wav"
+  },
+  {
+   "id": "08",
+   "seed": 34,
+   "secs": 8.5,
+   "lm_metadata": {
+    "bpm": 90,
+    "duration": 40,
+    "keyscale": "E minor",
+    "language": "unknown",
+    "timesignature": "4"
+   },
+   "file": "ace_08_hiphop_s34.wav"
+  },
+  {
+   "id": "08",
+   "seed": 35,
+   "secs": 8.5,
+   "lm_metadata": {
+    "bpm": 90,
+    "duration": 40,
+    "keyscale": "E minor",
+    "language": "unknown",
+    "timesignature": "4"
+   },
+   "file": "ace_08_hiphop_s35.wav"
+  },
+  {
+   "id": "08",
+   "seed": 36,
+   "secs": 8.5,
+   "lm_metadata": {
+    "bpm": 90,
+    "duration": 40,
+    "keyscale": "E minor",
+    "language": "unknown",
+    "timesignature": "4"
+   },
+   "file": "ace_08_hiphop_s36.wav"
+  },
+  {
+   "id": "08",
+   "seed": 37,
+   "secs": 8.5,
+   "lm_metadata": {
+    "bpm": 90,
+    "duration": 40,
+    "keyscale": "E minor",
+    "language": "unknown",
+    "timesignature": "4"
+   },
+   "file": "ace_08_hiphop_s37.wav"
+  },
+  {
+   "id": "08",
+   "seed": 38,
+   "secs": 8.3,
+   "lm_metadata": {
+    "bpm": 90,
+    "duration": 40,
+    "keyscale": "E minor",
+    "language": "unknown",
+    "timesignature": "4"
+   },
+   "file": "ace_08_hiphop_s38.wav"
+  },
+  {
+   "id": "08",
+   "seed": 39,
+   "secs": 8.3,
+   "lm_metadata": {
+    "bpm": 90,
+    "duration": 40,
+    "keyscale": "E minor",
+    "language": "unknown",
+    "timesignature": "4"
+   },
+   "file": "ace_08_hiphop_s39.wav"
+  },
+  {
+   "id": "08",
+   "seed": 40,
+   "secs": 8.3,
+   "lm_metadata": {
+    "bpm": 90,
+    "duration": 40,
+    "keyscale": "E minor",
+    "language": "unknown",
+    "timesignature": "4"
+   },
+   "file": "ace_08_hiphop_s40.wav"
+  },
+  {
+   "id": "08",
+   "seed": 41,
+   "secs": 8.3,
+   "lm_metadata": {
+    "bpm": 90,
+    "duration": 40,
+    "keyscale": "E minor",
+    "language": "unknown",
+    "timesignature": "4"
+   },
+   "file": "ace_08_hiphop_s41.wav"
+  },
+  {
+   "id": "08",
+   "seed": 42,
+   "secs": 8.3,
+   "lm_metadata": {
+    "bpm": 90,
+    "duration": 40,
+    "keyscale": "E minor",
+    "language": "unknown",
+    "timesignature": "4"
+   },
+   "file": "ace_08_hiphop_s42.wav"
+  },
+  {
+   "id": "08",
+   "seed": 43,
+   "secs": 8.3,
+   "lm_metadata": {
+    "bpm": 90,
+    "duration": 40,
+    "keyscale": "E minor",
+    "language": "unknown",
+    "timesignature": "4"
+   },
+   "file": "ace_08_hiphop_s43.wav"
+  },
+  {
+   "id": "08",
+   "seed": 44,
+   "secs": 8.3,
+   "lm_metadata": {
+    "bpm": 90,
+    "duration": 40,
+    "keyscale": "E minor",
+    "language": "unknown",
+    "timesignature": "4"
+   },
+   "file": "ace_08_hiphop_s44.wav"
+  },
+  {
+   "id": "08",
+   "seed": 45,
+   "secs": 8.3,
+   "lm_metadata": {
+    "bpm": 90,
+    "duration": 40,
+    "keyscale": "E minor",
+    "language": "unknown",
+    "timesignature": "4"
+   },
+   "file": "ace_08_hiphop_s45.wav"
+  },
+  {
+   "id": "09",
+   "seed": 30,
+   "secs": 8.4,
+   "lm_metadata": {
+    "bpm": 76,
+    "duration": 40,
+    "keyscale": "E major",
+    "language": "unknown",
+    "timesignature": "4"
+   },
+   "file": "ace_09_hindi_ballad_s30.wav"
+  },
+  {
+   "id": "09",
+   "seed": 31,
+   "secs": 8.4,
+   "lm_metadata": {
+    "bpm": 76,
+    "duration": 40,
+    "keyscale": "E major",
+    "language": "unknown",
+    "timesignature": "4"
+   },
+   "file": "ace_09_hindi_ballad_s31.wav"
+  },
+  {
+   "id": "09",
+   "seed": 32,
+   "secs": 8.4,
+   "lm_metadata": {
+    "bpm": 76,
+    "duration": 40,
+    "keyscale": "E major",
+    "language": "unknown",
+    "timesignature": "4"
+   },
+   "file": "ace_09_hindi_ballad_s32.wav"
+  },
+  {
+   "id": "09",
+   "seed": 33,
+   "secs": 8.4,
+   "lm_metadata": {
+    "bpm": 76,
+    "duration": 40,
+    "keyscale": "E major",
+    "language": "unknown",
+    "timesignature": "4"
+   },
+   "file": "ace_09_hindi_ballad_s33.wav"
+  },
+  {
+   "id": "09",
+   "seed": 34,
+   "secs": 8.4,
+   "lm_metadata": {
+    "bpm": 76,
+    "duration": 40,
+    "keyscale": "E major",
+    "language": "unknown",
+    "timesignature": "4"
+   },
+   "file": "ace_09_hindi_ballad_s34.wav"
+  },
+  {
+   "id": "09",
+   "seed": 35,
+   "secs": 8.4,
+   "lm_metadata": {
+    "bpm": 76,
+    "duration": 40,
+    "keyscale": "E major",
+    "language": "unknown",
+    "timesignature": "4"
+   },
+   "file": "ace_09_hindi_ballad_s35.wav"
+  },
+  {
+   "id": "09",
+   "seed": 36,
+   "secs": 8.4,
+   "lm_metadata": {
+    "bpm": 76,
+    "duration": 40,
+    "keyscale": "E major",
+    "language": "unknown",
+    "timesignature": "4"
+   },
+   "file": "ace_09_hindi_ballad_s36.wav"
+  },
+  {
+   "id": "09",
+   "seed": 37,
+   "secs": 8.4,
+   "lm_metadata": {
+    "bpm": 76,
+    "duration": 40,
+    "keyscale": "E major",
+    "language": "unknown",
+    "timesignature": "4"
+   },
+   "file": "ace_09_hindi_ballad_s37.wav"
+  },
+  {
+   "id": "09",
+   "seed": 38,
+   "secs": 8.4,
+   "lm_metadata": {
+    "bpm": 76,
+    "duration": 40,
+    "keyscale": "E major",
+    "language": "unknown",
+    "timesignature": "4"
+   },
+   "file": "ace_09_hindi_ballad_s38.wav"
+  },
+  {
+   "id": "09",
+   "seed": 39,
+   "secs": 8.4,
+   "lm_metadata": {
+    "bpm": 76,
+    "duration": 40,
+    "keyscale": "E major",
+    "language": "unknown",
+    "timesignature": "4"
+   },
+   "file": "ace_09_hindi_ballad_s39.wav"
+  },
+  {
+   "id": "09",
+   "seed": 40,
+   "secs": 8.4,
+   "lm_metadata": {
+    "bpm": 76,
+    "duration": 40,
+    "keyscale": "E major",
+    "language": "unknown",
+    "timesignature": "4"
+   },
+   "file": "ace_09_hindi_ballad_s40.wav"
+  },
+  {
+   "id": "09",
+   "seed": 41,
+   "secs": 8.4,
+   "lm_metadata": {
+    "bpm": 76,
+    "duration": 40,
+    "keyscale": "E major",
+    "language": "unknown",
+    "timesignature": "4"
+   },
+   "file": "ace_09_hindi_ballad_s41.wav"
+  },
+  {
+   "id": "09",
+   "seed": 42,
+   "secs": 8.4,
+   "lm_metadata": {
+    "bpm": 76,
+    "duration": 40,
+    "keyscale": "E major",
+    "language": "unknown",
+    "timesignature": "4"
+   },
+   "file": "ace_09_hindi_ballad_s42.wav"
+  },
+  {
+   "id": "09",
+   "seed": 43,
+   "secs": 8.4,
+   "lm_metadata": {
+    "bpm": 76,
+    "duration": 40,
+    "keyscale": "E major",
+    "language": "unknown",
+    "timesignature": "4"
+   },
+   "file": "ace_09_hindi_ballad_s43.wav"
+  },
+  {
+   "id": "09",
+   "seed": 44,
+   "secs": 8.4,
+   "lm_metadata": {
+    "bpm": 76,
+    "duration": 40,
+    "keyscale": "E major",
+    "language": "unknown",
+    "timesignature": "4"
+   },
+   "file": "ace_09_hindi_ballad_s44.wav"
+  },
+  {
+   "id": "09",
+   "seed": 45,
+   "secs": 8.4,
+   "lm_metadata": {
+    "bpm": 76,
+    "duration": 40,
+    "keyscale": "E major",
+    "language": "unknown",
+    "timesignature": "4"
+   },
+   "file": "ace_09_hindi_ballad_s45.wav"
+  },
+  {
+   "id": "10",
+   "seed": 30,
+   "secs": 8.3,
+   "lm_metadata": {
+    "bpm": 140,
+    "duration": 40,
+    "keyscale": "E major",
+    "language": "unknown",
+    "timesignature": "4"
+   },
+   "file": "ace_10_rock_anthem_s30.wav"
+  },
+  {
+   "id": "10",
+   "seed": 31,
+   "secs": 8.3,
+   "lm_metadata": {
+    "bpm": 140,
+    "duration": 40,
+    "keyscale": "E major",
+    "language": "unknown",
+    "timesignature": "4"
+   },
+   "file": "ace_10_rock_anthem_s31.wav"
+  },
+  {
+   "id": "10",
+   "seed": 32,
+   "secs": 8.3,
+   "lm_metadata": {
+    "bpm": 140,
+    "duration": 40,
+    "keyscale": "E major",
+    "language": "unknown",
+    "timesignature": "4"
+   },
+   "file": "ace_10_rock_anthem_s32.wav"
+  },
+  {
+   "id": "10",
+   "seed": 33,
+   "secs": 8.3,
+   "lm_metadata": {
+    "bpm": 140,
+    "duration": 40,
+    "keyscale": "E major",
+    "language": "unknown",
+    "timesignature": "4"
+   },
+   "file": "ace_10_rock_anthem_s33.wav"
+  },
+  {
+   "id": "10",
+   "seed": 34,
+   "secs": 8.3,
+   "lm_metadata": {
+    "bpm": 140,
+    "duration": 40,
+    "keyscale": "E major",
+    "language": "unknown",
+    "timesignature": "4"
+   },
+   "file": "ace_10_rock_anthem_s34.wav"
+  },
+  {
+   "id": "10",
+   "seed": 35,
+   "secs": 8.3,
+   "lm_metadata": {
+    "bpm": 140,
+    "duration": 40,
+    "keyscale": "E major",
+    "language": "unknown",
+    "timesignature": "4"
+   },
+   "file": "ace_10_rock_anthem_s35.wav"
+  },
+  {
+   "id": "10",
+   "seed": 36,
+   "secs": 8.3,
+   "lm_metadata": {
+    "bpm": 140,
+    "duration": 40,
+    "keyscale": "E major",
+    "language": "unknown",
+    "timesignature": "4"
+   },
+   "file": "ace_10_rock_anthem_s36.wav"
+  },
+  {
+   "id": "10",
+   "seed": 37,
+   "secs": 8.3,
+   "lm_metadata": {
+    "bpm": 140,
+    "duration": 40,
+    "keyscale": "E major",
+    "language": "unknown",
+    "timesignature": "4"
+   },
+   "file": "ace_10_rock_anthem_s37.wav"
+  },
+  {
+   "id": "10",
+   "seed": 38,
+   "secs": 8.6,
+   "lm_metadata": {
+    "bpm": 140,
+    "duration": 40,
+    "keyscale": "E major",
+    "language": "unknown",
+    "timesignature": "4"
+   },
+   "file": "ace_10_rock_anthem_s38.wav"
+  },
+  {
+   "id": "10",
+   "seed": 39,
+   "secs": 8.6,
+   "lm_metadata": {
+    "bpm": 140,
+    "duration": 40,
+    "keyscale": "E major",
+    "language": "unknown",
+    "timesignature": "4"
+   },
+   "file": "ace_10_rock_anthem_s39.wav"
+  },
+  {
+   "id": "10",
+   "seed": 40,
+   "secs": 8.6,
+   "lm_metadata": {
+    "bpm": 140,
+    "duration": 40,
+    "keyscale": "E major",
+    "language": "unknown",
+    "timesignature": "4"
+   },
+   "file": "ace_10_rock_anthem_s40.wav"
+  },
+  {
+   "id": "10",
+   "seed": 41,
+   "secs": 8.6,
+   "lm_metadata": {
+    "bpm": 140,
+    "duration": 40,
+    "keyscale": "E major",
+    "language": "unknown",
+    "timesignature": "4"
+   },
+   "file": "ace_10_rock_anthem_s41.wav"
+  },
+  {
+   "id": "10",
+   "seed": 42,
+   "secs": 8.6,
+   "lm_metadata": {
+    "bpm": 140,
+    "duration": 40,
+    "keyscale": "E major",
+    "language": "unknown",
+    "timesignature": "4"
+   },
+   "file": "ace_10_rock_anthem_s42.wav"
+  },
+  {
+   "id": "10",
+   "seed": 43,
+   "secs": 8.6,
+   "lm_metadata": {
+    "bpm": 140,
+    "duration": 40,
+    "keyscale": "E major",
+    "language": "unknown",
+    "timesignature": "4"
+   },
+   "file": "ace_10_rock_anthem_s43.wav"
+  },
+  {
+   "id": "10",
+   "seed": 44,
+   "secs": 8.6,
+   "lm_metadata": {
+    "bpm": 140,
+    "duration": 40,
+    "keyscale": "E major",
+    "language": "unknown",
+    "timesignature": "4"
+   },
+   "file": "ace_10_rock_anthem_s44.wav"
+  },
+  {
+   "id": "10",
+   "seed": 45,
+   "secs": 8.6,
+   "lm_metadata": {
+    "bpm": 140,
+    "duration": 40,
+    "keyscale": "E major",
+    "language": "unknown",
+    "timesignature": "4"
+   },
+   "file": "ace_10_rock_anthem_s45.wav"
+  }
+ ],
+ "total_secs": 958.8
+}
