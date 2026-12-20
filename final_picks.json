@@ -1,0 +1,42 @@
+{
+ "01": {
+  "mh": "baseline_mh/mh_01_lofi.wav",
+  "ace": "runs/i1_cut30/ace_01_lofi_s31.wav"
+ },
+ "02": {
+  "mh": "baseline_mh/mh_02_trailer.wav",
+  "ace": "runs/j1_cut30/ace_02_trailer_s50.wav"
+ },
+ "03": {
+  "mh": "baseline_mh/mh_03_future_bass_vlog.wav",
+  "ace": "runs/f1_cut30/ace_03_future_bass_vlog_s5.wav"
+ },
+ "04": {
+  "mh": "baseline_mh/mh_04_tech_ad.wav",
+  "ace": "runs/g1_cut30/ace_04_tech_ad_s14.wav"
+ },
+ "05": {
+  "mh": "baseline_mh/mh_05_jazz_cafe.wav",
+  "ace": "runs/g1_cut30/ace_05_jazz_cafe_s19.wav"
+ },
+ "06": {
+  "mh": "baseline_mh/mh_06_folk.wav",
+  "ace": "runs/i1_cut30/ace_06_folk_s35.wav"
+ },
+ "07": {
+  "mh": "baseline_mh/mh_07_synthpop.wav",
+  "ace": "runs/i1_cut30/ace_07_synthpop_s33.wav"
+ },
+ "08": {
+  "mh": "baseline_mh/mh_08_hiphop.wav",
+  "ace": "runs/k1_cut30/ace_08_hiphop_s66.wav"
+ },
+ "09": {
+  "mh": "baseline_mh/mh_09_hindi_ballad.wav",
+  "ace": "runs/k1_cut30/ace_09_hindi_ballad_s80.wav"
+ },
+ "10": {
+  "mh": "baseline_mh/mh_10_rock_anthem.wav",
+  "ace": "runs/j1_cut30/ace_10_rock_anthem_s53.wav"
+ }
+}

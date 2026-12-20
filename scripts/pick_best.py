@@ -37,8 +37,10 @@ RUNS = {  # run folder -> metrics csv  (Run A left out: the LM rewrote captions 
     "f1_cut30": "results_f1_cut30.csv",  # original prompts, XL turbo (8 steps)
     "g1_cut30": "results_g1_cut30.csv",  # 16 more seeds of the f1 setup
     "i1_cut30": "results_i1_cut30.csv",  # f1 setup with DCW 0.02/0.06 (ACE-Step's Think-mode values)
+    "j1_cut30": "results_j1_cut30.csv",  # DCW 0.02/0.09 (stronger high band: harsher again, not adopted)
+    "k1_cut30": "results_k1_cut30.csv",  # DCW 0.02/0.06, 24 more takes for prompts 01 02 04 05 08 09
 }
-FADED = {"c1_cut30", "c2_hindi", "d1_cut30", "d2_cut30", "e1_cut30", "e2_cut30", "f1_cut30", "g1_cut30", "i1_cut30"}
+FADED = {"c1_cut30", "c2_hindi", "d1_cut30", "d2_cut30", "e1_cut30", "e2_cut30", "f1_cut30", "g1_cut30", "i1_cut30", "j1_cut30", "k1_cut30"}
 
 
 def main():
