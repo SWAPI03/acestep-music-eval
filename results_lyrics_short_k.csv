@@ -1,0 +1,4 @@
+run,file,id,hyp_words,matched,heard,coverage_first,transcript
+short_k,ace_08_hiphop_s66.wav,08,40,38,0.95,0.76,"Woke up early with a plan in my head Turned everything on into fuel instead  Late nights working while the city sleeps Building something solid, building something  deep Step by step I'm on my way  Every grind gets me closer"
+short_k,ace_08_hiphop_s69.wav,08,14,12,0.857,0.118,"I'm on my way, every ground gets me closer each day, keep it movin'"
+short_k,ace_08_hiphop_s80.wav,08,46,43,0.935,0.811,"I woke up early with a plate in my head Turned every note into fuel instead  Late nights working while the city sleeps Building something solid, building something  deep  Step by step I'm on my way Every grind gets me closer each day  Keep it moving"
