@@ -1,6 +1,6 @@
 # ACE-Step 1.5 music eval
 
-**Status: final picks locked (20 Dec).** The blind listening page is built; the blind human verdict and the audio samples are still to come. Every number below comes from automatic metrics; none of it is a human verdict yet.
+**Status: final picks locked (20 Dec); first blind listening result in (21 Dec), from one listener.** Paired, loudness-matched samples are in `samples/`. Everything except the "Blind listening result" section comes from automatic metrics.
 
 ## Question
 
@@ -103,16 +103,39 @@ What the table says, and what it doesn't:
 - SongEval puts the ACE-Step take ahead on all 10 prompts, by 0.14 to 1.91. Audiobox enjoyment agrees on 9 of 10 (not the Hindi ballad). Lyrics come through more clearly on all 5 vocal prompts.
 - Prompt match is mixed: CLAP is higher for ACE-Step on 5 prompts and lower on 5, never by more than 0.05.
 - Magic Hour's clip ends 2 to 6 s early on 01 to 04 and 07. No ACE-Step pick has a dead tail or a silent gap.
-- The "less clear" sound the author heard is reduced, not gone. Against Magic Hour, five picks still have a top-band floor 3 to 5 dB higher (02, 05, 07, 08, 09), and three are noticeably brighter in the 2 to 6 kHz band (01 +4.3 dB, 06 +3.9 dB, 04 +11.8 dB, where Magic Hour's tech ad is unusually dark). Only the blind test can say whether listeners hear it.
+- The "less clear" sound the author heard is reduced, not gone. Against Magic Hour, five picks still have a top-band floor 3 to 5 dB higher (02, 05, 07, 08, 09), and three are noticeably brighter in the 2 to 6 kHz band (01 +4.3 dB, 06 +3.9 dB, 04 +11.8 dB, where Magic Hour's tech ad is unusually dark). The blind result below suggests it can be heard.
 - The DCW sweep found 0.06 cleanest on average, yet two picks come from the 0.09 run: take-to-take variation is larger than the setting's average effect, so best-of-N can still find a clean take there.
+
+## Blind listening result (21 Dec)
+
+One listener so far: the author, on the hosted blind page (code in `blind/index.html`) (each pair in random order and random sides, both clips loudness-matched to −14 LUFS, at least 10 s of each clip played before a vote).
+
+| Prompt | Preferred overall | Lyrics sung more clearly and correctly |
+|---|---|---|
+| 01 lo-fi | Magic Hour | |
+| 02 trailer | ACE-Step | |
+| 03 future bass | ACE-Step | |
+| 04 tech ad | Magic Hour | |
+| 05 jazz | ACE-Step | |
+| 06 folk | ACE-Step | ACE-Step |
+| 07 synthpop | ACE-Step | Magic Hour |
+| 08 hip hop | Magic Hour | Magic Hour |
+| 09 Hindi ballad | tie | ACE-Step |
+| 10 rock | ACE-Step | Magic Hour |
+| **Total** | **ACE-Step 6, Magic Hour 3, tie 1** | **ACE-Step 2, Magic Hour 3** |
+
+- This meets the 6-of-10 target exactly, but it is weak evidence. It is one listener, and he had heard every clip while picking, so the test was blind to the labels but not to the clips. With one listener, 6 to 3 is well within chance (two-sided sign test on the 9 decided pairs, p = 0.51). More listeners are needed before this means much.
+- Two of the three losses are the two picks that are brightest against Magic Hour in the 2 to 6 kHz band (04 +11.8 dB, 01 +4.3 dB). The third, 08, has a top-band floor 4.2 dB above Magic Hour's. This fits the harsh, slightly noisy sound noted earlier, though three pairs cannot prove it.
+- Lyrics: Whisper hears more of ACE-Step's words on all five vocal prompts, but by ear Magic Hour's singing was preferred on three (07, 08, 10). Word intelligibility is not the same thing as a good vocal delivery.
+- To add a listener: open the blind page, finish the ten pairs and send the result code. `scripts/tally_votes.py` decodes the codes against the private key, which stays out of the repo until listening is closed.
 
 ## Fairness and limits
 
 - ACE-Step gets best-of-N (87 to 125 takes per prompt across runs) with automatic filtering and a final pick by the scores, checked by ear. Magic Hour gets one take. The claim being tested is *ACE-Step plus automatic QC and selection* against a single Magic Hour take, not one model against the other take for take.
 - Most final ACE-Step clips are cut from 40 s generations with a 3 s fade. Magic Hour clips are its own 30 s output, unedited.
 - One sampler setting differs from ACE-Step's API defaults in seven of the ten picks: DCW 0.02 / 0.06 (five picks), the values ACE-Step's docs recommend with Think mode, or 0.02 / 0.09 (two picks). The other three use the API defaults. ACE-formatted prompts were tried and lost; the final clips use the same captions and lyrics Magic Hour got.
-- Audiobox, CLAP, Whisper and our hiss and balance measures are proxies. The blind A/B with listeners who don't work at Magic Hour decides.
-- In the listening test, both sides will be loudness-matched to −14 LUFS and played in random, blind order.
+- Audiobox, CLAP, Whisper and our hiss and balance measures are proxies. Only listeners decide, and so far there is one: the author, who doesn't work at Magic Hour but had heard the clips before.
+- In the listening test, both sides are loudness-matched to −14 LUFS and played in random, blind order. The samples in `samples/` are the same loudness-matched files.
 - The same seed does not reproduce the same clip across runs, so the saved files are the record.
 - 30-second clips only. The key detector is noisy, so key results are not used for any claim.
 
@@ -147,12 +170,13 @@ python scripts/final_lineup.py .                 # final picks against Magic Hou
 
 SongEval runs from its own repo (it needs transformers 4.x): `python eval.py -i <folder of clips> -o <out> --use_cpu True`; scores are collected in `songeval_all_takes.csv` (SongEval = 2 x mean of coherence, musicality, memorability, clarity).
 
-Audio is not in git. Each run folder keeps its `log.json` (settings, seeds, timings, planner metadata). The final paired samples will be added as MP3s.
+Raw audio is not in git. Each run folder keeps its `log.json` (settings, seeds, timings, planner metadata). The final pairs are in `samples/` as loudness-matched MP3s (192 kbps).
 
 ## Next
 
 - [x] Fix early endings (repaint tried; 40 s cut adopted)
 - [x] Clarity gap: Think-mode DCW values adopted; DCW sweep (0.06 vs 0.09); ACE-Step's own decoder kept
 - [x] Final pick per prompt (scores, checked by ear)
-- [ ] Blind A/B with 5 to 8 listeners, results table here
-- [ ] Paired MP3 samples (loudness-matched)
+- [x] Blind A/B, first listener (the author)
+- [ ] Blind A/B with 5 to 8 more listeners who haven't heard the clips
+- [x] Paired MP3 samples (loudness-matched)
