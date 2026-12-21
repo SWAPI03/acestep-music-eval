@@ -56,6 +56,7 @@ pre.lyr{white-space:pre-wrap;font:16px/1.6 "Instrument Sans",system-ui,sans-seri
 .pl{border:1px solid var(--line);border-radius:14px;padding:16px;background:var(--bg)}
 .pl h3{margin:0 0 10px;font-size:18px}
 .pl button.play{width:100%;min-height:56px;border-radius:12px;border:0;background:var(--deep);color:#fff;font-weight:700;display:flex;align-items:center;justify-content:center;gap:10px}
+.pl button.play:disabled{opacity:.6}
 .pl .wave{display:flex;align-items:end;gap:3px;height:34px;margin-top:12px}
 .pl .wave span{flex:1;background:var(--line);border-radius:2px}
 .pl .wave span.on{background:var(--acc)}
@@ -127,6 +128,17 @@ function newState(){
 
 function stop(){ auds.forEach(a => { try { a.pause(); } catch (e) {} }); }
 
+// Each clip is downloaded whole and played from a blob: URL. Some players (Safari, the iPhone app)
+// refuse to stream audio from this host, and the viewer always allows blob: media.
+const blobs = new Map();
+function clip(f){
+  if (!blobs.has(f)) blobs.set(f, fetch("audio/" + f)
+    .then(r => { if (!r.ok) throw new Error("HTTP " + r.status); return r.blob(); })
+    .then(b => URL.createObjectURL(new Blob([b], { type: "audio/mpeg" })))
+    .catch(e => { blobs.delete(f); throw e; }));
+  return blobs.get(f);
+}
+
 function opts(el, q, id){
   const labels = [["1", "Clip 1"], ["2", "Clip 2"], ["same", "No preference"]];
   if (q === "lyr") labels[2][1] = "About the same";
@@ -161,10 +173,22 @@ function render(){
       <small id="tm${k}">0:00 / 0:30</small>
     </div>`).join("");
   auds = st.sides[id].map((f, k) => {
-    const a = new Audio("audio/" + f); a.preload = "auto";
+    const a = new Audio(); a.preload = "auto";
     const btn = $("pb" + k), spans = $("wv" + k).children, tm = $("tm" + k);
+    const fetchIt = () => {
+      btn.disabled = true; btn.textContent = "Loading…";
+      clip(f).then(u => { a.src = u; btn.disabled = false; btn.textContent = "▶ Play"; tm.textContent = "0:00 / 0:30"; })
+        .catch(e => { btn.disabled = false; btn.textContent = "↻ Retry"; tm.textContent = "Couldn't load this clip (" + e.message + ")"; });
+    };
+    fetchIt();
+    a.onerror = () => { btn.textContent = "▶ Play"; tm.textContent = "Couldn't play this clip (error " + (a.error ? a.error.code : "?") + ")"; };
     btn.onclick = () => {
-      if (a.paused){ auds.forEach((o, j) => { if (j !== k) { o.pause(); $("pb" + j).textContent = "▶ Play"; } }); a.play().catch(() => { tm.textContent = "Tap again to play"; }); btn.textContent = "❚❚ Pause"; }
+      if (!a.src) { if (!btn.disabled) fetchIt(); return; }
+      if (a.paused){
+        auds.forEach((o, j) => { if (j !== k) { o.pause(); $("pb" + j).textContent = "▶ Play"; } });
+        btn.textContent = "❚❚ Pause";
+        a.play().catch(e => { btn.textContent = "▶ Play"; tm.textContent = e.name === "NotAllowedError" ? "Tap again to play" : "Couldn't play (" + e.name + ")"; });
+      }
       else { a.pause(); btn.textContent = "▶ Play"; }
     };
     a.ontimeupdate = () => {
@@ -179,6 +203,7 @@ function render(){
     return a;
   });
   document.querySelectorAll(".opts").forEach(el => opts(el, el.dataset.q, id));
+  const nx = st.order[st.i + 1]; if (nx) st.sides[nx].forEach(f => clip(f).catch(() => {}));
   $("back").disabled = st.i === 0;
   $("next").textContent = st.i === st.order.length - 1 ? "Finish" : "Next pair";
   progress(); gate();
