@@ -108,7 +108,7 @@ What the table says, and what it doesn't:
 
 ## Blind listening result (21 Dec)
 
-One listener so far: the author, on the hosted blind page (code in `blind/index.html`) (each pair in random order and random sides, both clips loudness-matched to −14 LUFS, at least 10 s of each clip played before a vote).
+One listener so far: the author, on the [hosted blind page](https://claude.ai/artifact/FaJT2QbQygA4b1qbYd2RZ1) (code in `blind/index.html`). Each pair plays in random order with random sides, both clips are loudness-matched to −14 LUFS, and at least 10 s of each clip must play before a vote.
 
 | Prompt | Preferred overall | Lyrics sung more clearly and correctly |
 |---|---|---|
@@ -127,7 +127,7 @@ One listener so far: the author, on the hosted blind page (code in `blind/index.
 - This meets the 6-of-10 target exactly, but it is weak evidence. It is one listener, and he had heard every clip while picking, so the test was blind to the labels but not to the clips. With one listener, 6 to 3 is well within chance (two-sided sign test on the 9 decided pairs, p = 0.51). More listeners are needed before this means much.
 - Two of the three losses are the two picks that are brightest against Magic Hour in the 2 to 6 kHz band (04 +11.8 dB, 01 +4.3 dB). The third, 08, has a top-band floor 4.2 dB above Magic Hour's. This fits the harsh, slightly noisy sound noted earlier, though three pairs cannot prove it.
 - Lyrics: Whisper hears more of ACE-Step's words on all five vocal prompts, but by ear Magic Hour's singing was preferred on three (07, 08, 10). Word intelligibility is not the same thing as a good vocal delivery.
-- To add a listener: open the blind page, finish the ten pairs and send the result code. `scripts/tally_votes.py` decodes the codes against the private key, which stays out of the repo until listening is closed.
+- To add a listener: open the blind page, finish the ten pairs and send the result code. Codes received so far are in `blind/result_codes.txt`; `scripts/tally_votes.py` decodes them against the private key, which stays out of the repo until listening is closed.
 
 ## Fairness and limits
 
