@@ -2,6 +2,8 @@
 
 **Status: final picks locked (20 Dec); first blind listening result in (21 Dec), from one listener.** Paired, loudness-matched samples are in `samples/`. Everything except the "Blind listening result" section comes from automatic metrics.
 
+Built with Claude (Anthropic) as a coding and analysis assistant; the experiment runs, listening tests and decisions are mine.
+
 ## Question
 
 Can the open-source diffusion music model **ACE-Step 1.5** make 30-second clips that listeners prefer over **Magic Hour's AI Music Generator** on the same prompts?
